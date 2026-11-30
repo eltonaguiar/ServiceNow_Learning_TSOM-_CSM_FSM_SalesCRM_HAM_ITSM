@@ -52,7 +52,7 @@
   - [Worked Example: `superman.exe` → DC Comics Software](#worked-example-supermanexe--dc-comics-software)
 - [Lab: Create Your First Asset](#lab-create-your-first-asset)
 - [Lab: Break Three Records, Diagnose the Symptom](#lab-break-three-records-diagnose-the-symptom)
-- [📺 Visual & Video Guides](#visual--video-guides)
+- [📺 Visual & Video Guides](#-visual--video-guides)
   - [HAM Overview](#ham-overview)
 - [SLAs, Dashboards & Workspaces](#slas-dashboards--workspaces)
   - [SLA Support](#sla-support)

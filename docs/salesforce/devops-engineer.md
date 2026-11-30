@@ -7,7 +7,7 @@
 **Confidence:** high on platform mechanics; tool button-paths differ by vendor, so those stay at the category level  
 **Job this track is built from:** [DevOps Engineer (Salesforce)](https://jobs.scotiabank.com/job/Toronto-DevOps-Engineer%28Salesforce%29-ON-M5H-1A1/606915617/), Requisition 276046, Commercial Banking Engineering, Toronto
 
-<p class="meta" style="margin-bottom: 24px;"><a href="../../index.md">← Back to ServiceNow Module Guides</a> · <a href="./crash-course.md">Crash course</a> · <a href="./navigation-breadcrumbs.md">Breadcrumbs</a> · <a href="./labs-design.md">Labs</a> · <a href="./user-management-data.md">Users & data</a></p>
+<p class="meta" style="margin-bottom: 24px;"><a href="../../../">← Back to ServiceNow Module Guides</a> · <a href="../crash-course/">Crash course</a> · <a href="../navigation-breadcrumbs/">Breadcrumbs</a> · <a href="../labs-design/">Labs</a> · <a href="../user-management-data/">Users & data</a></p>
 
 ---
 

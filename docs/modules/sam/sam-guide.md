@@ -79,7 +79,7 @@
   - [Now Learning (structured training)](#now-learning-structured-training)
   - [Product documentation](#product-documentation)
   - [Official videos](#official-videos)
-- [💡 Memory Aids & Mnemonics](#memory-aids--mnemonics)
+- [💡 Memory Aids & Mnemonics](#-memory-aids--mnemonics)
   - [Business Rule Types — BAA](#business-rule-types--baa)
   - [Client Script Types — LOCS](#client-script-types--locs)
   - [UI Policy vs Data Policy vs Client Script](#ui-policy-vs-data-policy-vs-client-script)

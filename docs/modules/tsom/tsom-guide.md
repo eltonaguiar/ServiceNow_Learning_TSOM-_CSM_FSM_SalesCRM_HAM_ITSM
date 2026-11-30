@@ -55,7 +55,7 @@
   - [What does not exist](#what-does-not-exist)
 - [Lab: Create Your First Telecom Service](#lab-create-your-first-telecom-service)
   - [What you just did, in plain English](#what-you-just-did-in-plain-english)
-- [📺 Visual & Video Guides](#visual--video-guides)
+- [📺 Visual & Video Guides](#-visual--video-guides)
   - [TSM Showcase](#tsm-showcase)
 - [SLAs, Dashboards & Workspaces](#slas-dashboards--workspaces)
   - [SLA Support](#sla-support)

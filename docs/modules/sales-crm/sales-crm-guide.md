@@ -64,7 +64,7 @@
   - [Out-of-Box Dashboards](#out-of-box-dashboards)
   - [Out-of-Box Workspaces](#out-of-box-workspaces)
 - [Quiz](#quiz)
-- [📺 Visual & Video Guides](#visual--video-guides)
+- [📺 Visual & Video Guides](#-visual--video-guides)
   - [Comprehensive Overview: Sales and Order Management](#comprehensive-overview-sales-and-order-management)
   - [Getting Started Webinar](#getting-started-webinar)
   - [Detailed Demo: Lead to Order](#detailed-demo-lead-to-order)

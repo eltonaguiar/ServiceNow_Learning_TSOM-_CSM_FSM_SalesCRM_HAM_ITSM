@@ -39,7 +39,7 @@
   - [Account → Case → Entitlement Flow](#account--case--entitlement-flow)
   - [CSM Business Model (B2B / B2C / B2B2C / B2B2E)](#csm-business-model-b2b--b2c--b2b2c--b2b2e)
 - [Lab: Create Your First Customer Case](#lab-create-your-first-customer-case)
-- [📺 Visual & Video Guides](#visual--video-guides)
+- [📺 Visual & Video Guides](#-visual--video-guides)
   - [CSM Full Overview](#csm-full-overview)
 - [SLAs, Dashboards & Workspaces](#slas-dashboards--workspaces)
 - [Quiz](#quiz)

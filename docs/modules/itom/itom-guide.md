@@ -71,7 +71,7 @@
 - [Upgrade Strategy & Instance Strategy](#upgrade-strategy--instance-strategy)
 - [Integration & Credential Hygiene](#integration--credential-hygiene)
 - [Quiz](#quiz)
-- [💡 Memory Aids & Mnemonics](#memory-aids--mnemonics)
+- [💡 Memory Aids & Mnemonics](#-memory-aids--mnemonics)
   - [Business Rule Types — BAA](#business-rule-types--baa)
   - [Client Script Types — LOCS](#client-script-types--locs)
   - [UI Policy vs Data Policy vs Client Script](#ui-policy-vs-data-policy-vs-client-script)
