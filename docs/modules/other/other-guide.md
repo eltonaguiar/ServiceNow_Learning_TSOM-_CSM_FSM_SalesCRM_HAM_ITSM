@@ -116,7 +116,7 @@ For each item you'll find an ELI5 explanation, the business reason companies use
   - [Scenario 2: Alice edits directly in Prod, Bob commits an update set to Prod](#scenario-2-alice-edits-directly-in-prod-bob-commits-an-update-set-to-prod)
   - [Scenario 3: What the "conflict" actually looks like](#scenario-3-what-the-conflict-actually-looks-like)
   - [The fixing process](#the-fixing-process)
-- [💡 Memory Aids & Mnemonics](#-memory-aids--mnemonics)
+- [💡 Memory Aids & Mnemonics](#memory-aids--mnemonics)
   - [Business Rule Types — BAA](#business-rule-types--baa)
   - [Client Script Types — LOCS](#client-script-types--locs)
   - [UI Policy vs Data Policy vs Client Script](#ui-policy-vs-data-policy-vs-client-script)
@@ -159,6 +159,7 @@ For each item you'll find an ELI5 explanation, the business reason companies use
 - [Quick Glossary (All Sections)](#quick-glossary-all-sections)
 
 - [Further learning:](#further-learning)
+
 ---
 
 - [Purpose](#purpose)
@@ -241,7 +242,7 @@ For each item you'll find an ELI5 explanation, the business reason companies use
   - [Scenario 2: Alice edits directly in Prod, Bob commits an update set to Prod](#scenario-2-alice-edits-directly-in-prod-bob-commits-an-update-set-to-prod)
   - [Scenario 3: What the "conflict" actually looks like](#scenario-3-what-the-conflict-actually-looks-like)
   - [The fixing process](#the-fixing-process)
-- [💡 Memory Aids & Mnemonics](#-memory-aids--mnemonics)
+- [💡 Memory Aids & Mnemonics](#memory-aids--mnemonics)
   - [Business Rule Types — BAA](#business-rule-types--baa)
   - [Client Script Types — LOCS](#client-script-types--locs)
   - [UI Policy vs Data Policy vs Client Script](#ui-policy-vs-data-policy-vs-client-script)
@@ -1271,10 +1272,10 @@ There is no diff view in ServiceNow. You only see the aftermath:
 
 ## Related Guides
 
-- [ITSM guide](./itsm-guide.md)
-- [CSM guide](./csm-guide.md)
-- [FSM guide](./fsm-guide.md)
-- [Sales CRM guide](./sales-crm-guide.md)
+- [ITSM guide](../../itsm/itsm-guide/)
+- [CSM guide](../../csm/csm-guide/)
+- [FSM guide](../../fsm/fsm-guide/)
+- [Sales CRM guide](../../sales-crm/sales-crm-guide/)
 
 ---
 

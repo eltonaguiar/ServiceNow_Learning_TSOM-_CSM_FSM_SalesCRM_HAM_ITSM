@@ -37,8 +37,8 @@
   - [Out-of-Box Dashboards](#out-of-box-dashboards)
   - [Out-of-Box Workspaces](#out-of-box-workspaces)
 - [Quiz](#quiz)
-- [🎓 Official Learning Resources](#-official-learning-resources)
-  - [📺 Verified Videos & Playlists](#-verified-videos--playlists)
+- [🎓 Official Learning Resources](#official-learning-resources)
+  - [📺 Verified Videos & Playlists](#verified-videos--playlists)
   - [🚀 Quick Start Guide](#quick-start-guide)
   - [🚀 The Authoritative Path](#the-authoritative-path)
 - [💡 Memory Aids & Mnemonics](#memory-aids--mnemonics)
@@ -55,6 +55,7 @@
 
 
 - [Further learning:](#further-learning)
+
 ---
 
 ## Purpose
@@ -503,9 +504,9 @@ Fallback link: [App Engine Studio Official Overview](https://www.youtube.com/wat
 
 ## Related Guides
 
-- [ITSM guide](./itsm-guide.md)
-- [CSM guide](./csm-guide.md)
-- [FSM guide](./fsm-guide.md)
+- [ITSM guide](../../itsm/itsm-guide/)
+- [CSM guide](../../csm/csm-guide/)
+- [FSM guide](../../fsm/fsm-guide/)
 
 ---
 

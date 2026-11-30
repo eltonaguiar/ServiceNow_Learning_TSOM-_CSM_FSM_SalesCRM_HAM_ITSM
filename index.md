@@ -187,9 +187,9 @@ Every module guide follows the same repeatable process:
 
 ## Additional Resources
 
-- **[Other - Platform Cross-Cutting Skills](docs/cross-cutting/)** — Integrations, Scripting, Jelly, Update Sets vs Source Control, App Engine & scoped apps, CMDB de-dup & health, Major Incident Management, CAB & change types, JDBC/ODBC via MID Server, Platform Governance & Lead Layer
-- **[Other - Interview Prep Guide](docs/interviews/prioritized-prep-list/)** — Prioritized by interview order
-- **[Other - Learning Paths](docs/learning/)** — Official courses & certifications
-- **[Other - Video Library](docs/youtube/)** — Official channels & playlists
+- **[Other - Platform Cross-Cutting Skills](../docs/cross-cutting/)** — Integrations, Scripting, Jelly, Update Sets vs Source Control, App Engine & scoped apps, CMDB de-dup & health, Major Incident Management, CAB & change types, JDBC/ODBC via MID Server, Platform Governance & Lead Layer
+- **[Other - Interview Prep Guide](../docs/interviews/prioritized-prep-list/)** — Prioritized by interview order
+- **[Other - Learning Paths](../docs/learning/)** — Official courses & certifications
+- **[Other - Video Library](../docs/youtube/)** — Official channels & playlists
 
 ServiceNow Module Guides — a working notebook, not product documentation. Verify behaviour against your own instance and the official ServiceNow docs.

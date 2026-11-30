@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Getting Started — six ServiceNow modules
+
 ---
 
 # Getting Started — TSOM · CSM · FSM · Sales CRM · HAM · ITSM
@@ -20,7 +21,7 @@ side by side:
 
 ## Start with the foundation page
 
-[`foundation.md`](./foundation.md) is the cross-cutting page: key system properties, metadata
+[`foundation.md`](foundation/) is the cross-cutting page: key system properties, metadata
 breadcrumbs, guided setup vs configuration vs customization (and upgrade safety), the critical
 foundation data per module, metrics with their source tables, OOTB dashboards, and the artefact set
 the success packs say to build.
@@ -29,15 +30,15 @@ the success packs say to build.
 
 | Module | What it is for | Start here |
 |---|---|---|
-| **ITSM** | Incident → problem → change → request, with SLAs that survive an audit | [ITSM guide](./itsm.md) |
-| **CSM** | Who the customer is, what they own, what they are entitled to | [CSM guide](./csm.md) |
-| **FSM** | Dispatching a job to the right technician with the right parts | [FSM guide](./fsm.md) |
-| **Sales CRM** | Lead → opportunity → quote → order → sold product and entitlement | [Sales CRM guide](./sales-crm.md) |
-| **HAM** | Where every device is, who has it, what it cost, when it retires | [HAM guide](./ham.md) |
-|| **Discovery** | What is actually on the network — MID Server scans, File-Based Discovery, and a CMDB you can trust | [Discovery guide](./discovery.md) ||
-|| **HRSD** | HR cases, employee profiles, lifecycle events (hire/terminate), skills-based routing | [HRSD guide](./hrsd.md) ||
-|| **Service Mapping** | Which CIs support a business service, and how they connect — pattern-based top-down service maps | [Service Mapping guide](./servicemapping.md) ||
-| **TSOM** | Telecom network model, alarms, and service/customer impact | [TSOM guide](./tsom.md) |
+| **ITSM** | Incident → problem → change → request, with SLAs that survive an audit | [ITSM guide](itsm/) |
+| **CSM** | Who the customer is, what they own, what they are entitled to | [CSM guide](csm/) |
+| **FSM** | Dispatching a job to the right technician with the right parts | [FSM guide](fsm/) |
+| **Sales CRM** | Lead → opportunity → quote → order → sold product and entitlement | [Sales CRM guide](sales-crm/) |
+| **HAM** | Where every device is, who has it, what it cost, when it retires | [HAM guide](ham/) |
+|| **Discovery** | What is actually on the network — MID Server scans, File-Based Discovery, and a CMDB you can trust | [Discovery guide](discovery/) ||
+|| **HRSD** | HR cases, employee profiles, lifecycle events (hire/terminate), skills-based routing | [HRSD guide](hrsd/) ||
+|| **Service Mapping** | Which CIs support a business service, and how they connect — pattern-based top-down service maps | [Service Mapping guide](servicemapping/) ||
+| **TSOM** | Telecom network model, alarms, and service/customer impact | [TSOM guide](tsom/) |
 
 ---
 
@@ -92,4 +93,4 @@ are back to synchronising systems.
 - Code samples are patterns, not vendor code. Create the record in an instance, export the
   update set, and review the XML — hand-written XML is for diffing, not importing.
 - Longer module walkthroughs (ELI5 explanations, breadcrumbs, quizzes) live under
-  [`docs/modules/`](../docs/modules/).
+  [`docs/modules/`](https://github.com/eltonaguiar/ServiceNow_Learning_TSOM-_CSM_FSM_SalesCRM_HAM_ITSM/tree/main/docs/modules).

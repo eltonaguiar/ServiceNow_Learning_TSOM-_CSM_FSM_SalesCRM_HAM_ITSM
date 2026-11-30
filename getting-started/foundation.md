@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Foundation — properties, metadata, configuration vs customization
+
 ---
 
 # Foundation — the layer under all six modules
@@ -15,7 +16,7 @@ are identical whether you are in ITSM, CSM, FSM, Sales CRM, HAM or TSOM:
 5. **Metrics and dashboards** — what to report, and where the numbers come from
 6. **What the success packs say to build** — the artefact set that proves you did it
 
-Module guides: [ITSM](./itsm.md) · [CSM](./csm.md) · [FSM](./fsm.md) · [Sales CRM](./sales-crm.md) · [HAM](./ham.md) · [TSOM](./tsom.md)
+Module guides: [ITSM](../itsm/) · [CSM](../csm/) · [FSM](../fsm/) · [Sales CRM](../sales-crm/) · [HAM](../ham/) · [TSOM](../tsom/)
 
 ---
 

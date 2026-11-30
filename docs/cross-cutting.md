@@ -188,7 +188,7 @@ flowchart TD
 
 **Setup in one breath:** install/activate the IDR plugin → configure the producer and consumer instance connections → create a **replication set** per data domain → choose tables/fields + direction → run the **initial seed** → monitor replication status and stats from the IDR administrator view.
 
-> Full walkthrough and interview Q&A: see [Integrations — Instance Data Replication](./interviews/integrations.md#instance-data-replication-idr--instance-to-instance-sync).
+> Full walkthrough and interview Q&A: see [Instance Data Replication](#instance-data-replication-idr--instance-to-instance-data-sync).
 
 ---
 

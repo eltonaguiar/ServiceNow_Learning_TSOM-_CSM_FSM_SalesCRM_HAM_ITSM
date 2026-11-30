@@ -1,13 +1,14 @@
 ---
 layout: default
 title: CSM — Getting Started
+
 ---
 
 # CSM — Getting Started (2026)
 
 **One line:** CSM answers three questions on every interaction — *who is the customer, what do they own, what are they entitled to* — and ties them to one record: the case.
 
-Back to the [guide index](./index.md) · [ITSM](./itsm.md) · [FSM](./fsm.md) · [TSOM](./tsom.md) · [Sales CRM](./sales-crm.md) · [HAM](./ham.md)
+Back to the [guide index](../) · [ITSM](../itsm/) · [FSM](../fsm/) · [TSOM](../tsom/) · [Sales CRM](../sales-crm/) · [HAM](../ham/)
 
 ---
 
@@ -189,6 +190,6 @@ Trigger: Case created
 
 ## 8. Where to go next
 
-- [FSM](./fsm.md) — the same account/install-base/entitlement data, dispatched to a technician.
-- [Sales CRM](./sales-crm.md) — where the sold product, contract and entitlement are actually created.
+- [FSM](../fsm/) — the same account/install-base/entitlement data, dispatched to a technician.
+- [Sales CRM](../sales-crm/) — where the sold product, contract and entitlement are actually created.
 - Longer walkthrough: `docs/modules/csm/csm-guide.md`.

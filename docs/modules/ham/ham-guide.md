@@ -52,7 +52,7 @@
   - [Worked Example: `superman.exe` → DC Comics Software](#worked-example-supermanexe--dc-comics-software)
 - [Lab: Create Your First Asset](#lab-create-your-first-asset)
 - [Lab: Break Three Records, Diagnose the Symptom](#lab-break-three-records-diagnose-the-symptom)
-- [📺 Visual & Video Guides](#-visual--video-guides)
+- [📺 Visual & Video Guides](#visual--video-guides)
   - [HAM Overview](#ham-overview)
 - [SLAs, Dashboards & Workspaces](#slas-dashboards--workspaces)
   - [SLA Support](#sla-support)
@@ -77,6 +77,7 @@
 
 
 - [Further learning:](#further-learning)
+
 ---
 
 ## Purpose
@@ -713,7 +714,7 @@ flowchart TD
 
 ## Deep Dive: File-Based Discovery and the Discovery Configuration Console
 
-> **Full module:** File-Based Discovery now has a complete home in the [Discovery module guide](../discovery/discovery-guide.md) — console areas, the filtering model, worked examples, and the three-step run-and-verify procedure (Status record + the `snc_tmp_*.tmp` scan file on the target). This section keeps the SAM-side configuration view.
+> **Full module:** File-Based Discovery now has a complete home in the [Discovery module guide](../../discovery/discovery-guide/) — console areas, the filtering model, worked examples, and the three-step run-and-verify procedure (Status record + the `snc_tmp_*.tmp` scan file on the target). This section keeps the SAM-side configuration view.
 
 File-Based Discovery finds installed software on Windows, UNIX/Linux, and macOS machines from the files actually on disk — even when the software left no registration data (no installer record, no registry entry). It runs during the **exploration phase** of a normal Discovery, via the MID Server, and its results feed File Signature Normalization (next section) and the software installation records SAM reconciles against.
 
@@ -1085,12 +1086,12 @@ Fallback link: [Hardware Asset Management Official Overview](https://www.youtube
 
 ## Related Guides
 
-- [CMDB guide](./cmdb-guide.md)
-- [Discovery guide](./discovery-guide.md)
-- [ITSM guide](./itsm-guide.md)
-- [CSM guide](./csm-guide.md)
-- [FSM guide](./fsm-guide.md)
-- [HAM getting-started](./../../getting-started/ham.md)
+- [CMDB guide](../../cmdb/cmdb-guide/)
+- [Discovery guide](../../discovery/discovery-guide/)
+- [ITSM guide](../../itsm/itsm-guide/)
+- [CSM guide](../../csm/csm-guide/)
+- [FSM guide](../../fsm/fsm-guide/)
+- [HAM getting-started](../../../../getting-started/ham/)
 
 ---
 

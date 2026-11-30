@@ -71,7 +71,7 @@
 - [Upgrade Strategy & Instance Strategy](#upgrade-strategy--instance-strategy)
 - [Integration & Credential Hygiene](#integration--credential-hygiene)
 - [Quiz](#quiz)
-- [💡 Memory Aids & Mnemonics](#-memory-aids--mnemonics)
+- [💡 Memory Aids & Mnemonics](#memory-aids--mnemonics)
   - [Business Rule Types — BAA](#business-rule-types--baa)
   - [Client Script Types — LOCS](#client-script-types--locs)
   - [UI Policy vs Data Policy vs Client Script](#ui-policy-vs-data-policy-vs-client-script)
@@ -88,6 +88,7 @@
   - [Official Videos & Playlists](#official-videos--playlists)
 
 - [Further learning:](#further-learning)
+
 ---
 
 ## Purpose
@@ -1636,12 +1637,12 @@ You are done when, on one instance, you can show: **one server discovered** (CI 
 
 ## Related Guides
 
-- [Discovery guide](./discovery-guide.md)
-- [Service Mapping guide](./servicemapping-guide.md)
-- [CMDB guide](./cmdb-guide.md)
-- [ITSM guide](./itsm-guide.md)
-- [TSOM guide](./tsom-guide.md)
-- [ITOM getting-started](./../../getting-started/itom.md)
+- [Discovery guide](../../discovery/discovery-guide/)
+- [Service Mapping guide](../../servicemapping/servicemapping-guide/)
+- [CMDB guide](../../cmdb/cmdb-guide/)
+- [ITSM guide](../../itsm/itsm-guide/)
+- [TSOM guide](../../tsom/tsom-guide/)
+- [ITOM getting-started](../../../../getting-started/)
 
 ---
 

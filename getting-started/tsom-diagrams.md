@@ -1,11 +1,12 @@
 ---
 layout: default
 title: TSOM Diagrams — Core Concepts Slideshow
+
 ---
 
 # TSOM Diagrams — Core Concepts Slideshow
 
-Back to the [guide index](./index.md) · [TSOM guide](../docs/modules/tsom/tsom-guide/) · [TSOM capabilities](../docs/modules/tsom/tsom-capabilities/)
+Back to the [guide index](../) · [TSOM guide](../../docs/modules/tsom/tsom-guide/) · [TSOM capabilities](../../docs/modules/tsom/tsom-capabilities/)
 
 ---
 
@@ -116,8 +117,8 @@ flowchart TD
 
 ### Related content
 
-- [TSOM Guide — full module reference](../docs/modules/tsom/tsom-guide/)
-- [TSOM Capabilities — breadcrumb map & component list](../docs/modules/tsom/tsom-capabilities/)
+- [TSOM Guide — full module reference](../../docs/modules/tsom/tsom-guide/)
+- [TSOM Capabilities — breadcrumb map & component list](../../docs/modules/tsom/tsom-capabilities/)
 
 <style>
 .diagram-slideshow { margin: 1.5em 0; border: 1px solid var(--border-color, #333); border-radius: 8px; background: var(--card-bg, #1a1a1a); }

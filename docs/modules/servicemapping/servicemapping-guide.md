@@ -73,7 +73,7 @@
   - [4. Example: Banking Customer Portal](#4-example-banking-customer-portal)
   - [5. Important Interview Distinctions](#5-important-interview-distinctions)
   - [Business Application vs Application Service vs Infrastructure CI](#business-application-vs-application-service-vs-infrastructure-ci)
-- [💡 Memory Aids & Mnemonics](#-memory-aids--mnemonics)
+- [💡 Memory Aids & Mnemonics](#memory-aids--mnemonics)
   - [Business Rule Types — BAA](#business-rule-types--baa)
   - [Client Script Types — LOCS](#client-script-types--locs)
   - [UI Policy vs Data Policy vs Client Script](#ui-policy-vs-data-policy-vs-client-script)
@@ -85,12 +85,13 @@
   - [Debugging — Log First, Then Debug](#debugging--log-first-then-debug)
 - [Related Guides](#related-guides)
 - [Official Learning Resources](#official-learning-resources)
-  - [📺 Verified Videos & Playlists](#-verified-videos--playlists)
-  - [🚀 Quick Start Guide](#-quick-start-guide)
-  - [🚀 The Authoritative Path](#-the-authoritative-path)
+  - [📺 Verified Videos & Playlists](#verified-videos--playlists)
+  - [🚀 Quick Start Guide](#quick-start-guide)
+  - [🚀 The Authoritative Path](#the-authoritative-path)
 
 
 - [Further learning:](#further-learning)
+
 ---
 
 ## Purpose
@@ -1587,11 +1588,11 @@ The application service represents the **production deployment** of the banking 
 
 ## Related Guides
 
-- [Discovery guide](./discovery-guide.md)
-- [CMDB guide](./cmdb-guide.md)
-- [ITOM guide](./itom-guide.md)
-- [ITSM guide](./itsm-guide.md)
-- [Service Mapping getting-started](./../../getting-started/servicemapping.md)
+- [Discovery guide](../../discovery/discovery-guide/)
+- [CMDB guide](../../cmdb/cmdb-guide/)
+- [ITOM guide](../../itom/itom-guide/)
+- [ITSM guide](../../itsm/itsm-guide/)
+- [Service Mapping getting-started](../../../../getting-started/servicemapping/)
 
 ---
 

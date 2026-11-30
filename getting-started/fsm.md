@@ -1,13 +1,14 @@
 ---
 layout: default
 title: FSM — Getting Started
+
 ---
 
 # FSM — Getting Started (2026)
 
 **One line:** FSM takes a job that cannot be done remotely, decides *who* should do it, *when*, and with *what parts*, then proves it happened.
 
-Back to the [guide index](./index.md) · [CSM](./csm.md) · [ITSM](./itsm.md) · [TSOM](./tsom.md) · [Sales CRM](./sales-crm.md) · [HAM](./ham.md)
+Back to the [guide index](../) · [CSM](../csm/) · [ITSM](../itsm/) · [TSOM](../tsom/) · [Sales CRM](../sales-crm/) · [HAM](../ham/)
 
 ---
 
@@ -209,6 +210,6 @@ function onSubmit() {
 
 ## 8. Where to go next
 
-- [HAM](./ham.md) — the parts and assets FSM consumes.
-- [CSM](./csm.md) — where the case that becomes a work order starts.
+- [HAM](../ham/) — the parts and assets FSM consumes.
+- [CSM](../csm/) — where the case that becomes a work order starts.
 - Longer walkthrough: `docs/modules/fsm/fsm-guide.md`.

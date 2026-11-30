@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Service Catalog
+
 ---
 
 # Service Catalog
@@ -23,6 +24,7 @@ client scripts, fulfilment flows) were not taught anywhere.
 - [Interview questions](#interview-questions)
 
 - [Further learning:](#further-learning)
+
 ---
 
 ## What the catalog is for
@@ -164,7 +166,7 @@ cannot express. A UI policy with a catalog condition is maintainable by someone 
 which matters when you are not the only admin.
 
 **Neither is security.** Client-side rules are bypassable. If a field must not be written, enforce it with an ACL
-and a server-side check — see [Platform Cross-Cutting Skills](../../cross-cutting/).
+and a server-side check — see [Platform Cross-Cutting Skills](../../../cross-cutting/).
 
 ## Fulfilment flows
 
@@ -246,10 +248,10 @@ remove demand rather than service it faster.
 
 ## Related
 
-- [ITSM](../itsm/itsm-guide/) — the request/incident tables fulfilment writes to
-- [GlideRecord & Server-Side Data Access](../scripting/gliderecord-guide/) — server-side validation for catalog
-- [Platform Cross-Cutting Skills](../../cross-cutting/) — ACLs, Flow Designer, update sets
-- [HRSD](../hrsd/hrsd-guide/) — employee-centre catalog patterns, the closest analogue to a store portal
+- [ITSM](../../itsm/itsm-guide/) — the request/incident tables fulfilment writes to
+- [GlideRecord & Server-Side Data Access](../../scripting/gliderecord-guide/) — server-side validation for catalog
+- [Platform Cross-Cutting Skills](../../../cross-cutting/) — ACLs, Flow Designer, update sets
+- [HRSD](../../hrsd/hrsd-guide/) — employee-centre catalog patterns, the closest analogue to a store portal
 
 ## Further learning:
 

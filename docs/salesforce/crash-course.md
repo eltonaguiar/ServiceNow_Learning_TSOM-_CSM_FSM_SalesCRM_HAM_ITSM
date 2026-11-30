@@ -482,7 +482,7 @@ for (Account a : accounts) {
 | Limit | Default | Context |
 |-------|---------|---------|
 | Apex classes/triggers | 1 million characters | Code size limit |
-| Test methods | Must cover 75%+ of code | Deployment requires coverage; the exact rule depends on the test level — see the [DevOps track](./devops-engineer.md#9-tests-and-validation) |
+| Test methods | Must cover 75%+ of code | Deployment requires coverage; the exact rule depends on the test level — see the [DevOps track](../devops-engineer/#9-tests-and-validation) |
 | Email (single) | 5,000 per day | `Messaging.SingleEmailMessage` |
 | Email (mass) | 10 per day | `Messaging.MassEmailMessage` |
 | Scheduled jobs | 100 concurrent | `@future`, Queueable, Batch Apex |
@@ -625,6 +625,6 @@ Trailhead is Salesforce's free, gamified learning platform. Start here:
 - [ ] Build a basic LWC component
 - [ ] Set up Named Credentials and make a REST callout
 - [ ] Review Debug Logs for a failed operation
-- [ ] If you are aiming at a Salesforce DevOps / release role, continue with the [DevOps Engineer training track](./devops-engineer.md) (pipelines, sandboxes, packages, rollback)
+- [ ] If you are aiming at a Salesforce DevOps / release role, continue with the [DevOps Engineer training track](../devops-engineer/) (pipelines, sandboxes, packages, rollback)
 
 ---

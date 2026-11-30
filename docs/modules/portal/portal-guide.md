@@ -33,6 +33,7 @@
 - [Official resources](#official-resources)
 
 - [Further learning:](#further-learning)
+
 ---
 
 ## Why this matters
@@ -114,7 +115,7 @@ A widget (`sp_widget`) has four code areas plus option config:
 | **Link function** | Browser (optional) | DOM manipulation after render; runs **last** |
 | **Option schema** | Config | Declares instance options (types, defaults) |
 
-> Lifecycle order: **Server → HTML → Client Controller → Link (optional)**. See the [Angular guide](angular-guide) for the full flow, `$scope`, `server.update()`, GlideAjax, and Scripted REST integration.
+> Lifecycle order: **Server → HTML → Client Controller → Link (optional)**. See the Angular guide for the full flow, `$scope`, `server.update()`, GlideAjax, and Scripted REST integration.
 
 ### Themes, CSS, and responsiveness
 
@@ -268,10 +269,10 @@ ServiceNow ships several OOB portals. Each is built on one of the two stacks —
 
 ## Related guides
 
-- [Angular guide](angular-guide) — AngularJS Service Portal widgets, the Server→HTML→Client→Link lifecycle, Scripted REST integration, and Page Variants vs Route Maps.
-- [App Engine Studio guide](../app-engine/app-engine-guide) — building scoped apps and experiences.
-- [Service Catalog guide](../catalog/catalog-guide) — catalog items and fulfillment that portals surface.
-- [HRSD guide](../hrsd/hrsd-guide) — HR services delivered through Employee Center.
+- Angular guide — AngularJS Service Portal widgets, the Server→HTML→Client→Link lifecycle, Scripted REST integration, and Page Variants vs Route Maps.
+- [App Engine Studio guide](../../app-engine/app-engine-guide/) — building scoped apps and experiences.
+- [Service Catalog guide](../../catalog/catalog-guide/) — catalog items and fulfillment that portals surface.
+- [HRSD guide](../../hrsd/hrsd-guide/) — HR services delivered through Employee Center.
 
 ---
 

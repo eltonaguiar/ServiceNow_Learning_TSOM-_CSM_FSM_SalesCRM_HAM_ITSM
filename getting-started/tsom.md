@@ -1,13 +1,14 @@
 ---
 layout: default
 title: TSOM — Getting Started
+
 ---
 
 # TSOM — Getting Started (2026)
 
 **One line:** TSOM is the telecom operating layer on top of the CMDB — model the network, ingest its alarms and performance, and see which *customers and services* are affected before the NOC does.
 
-Back to the [guide index](./index.md) · [CSM](./csm.md) · [FSM](./fsm.md) · [ITSM](./itsm.md) · [Sales CRM](./sales-crm.md) · [HAM](./ham.md) · [TSOM Diagrams Slideshow](./tsom-diagrams.md)
+Back to the [guide index](../) · [CSM](../csm/) · [FSM](../fsm/) · [ITSM](../itsm/) · [Sales CRM](../sales-crm/) · [HAM](../ham/) · [TSOM Diagrams Slideshow](../tsom-diagrams/)
 
 ---
 
@@ -206,8 +207,8 @@ Map `objectInstance` onto a CI with a lookup rule. Anything unmatched should lan
 
 ## 8. Where to go next
 
-- [CSM](./csm.md) — how the affected subscriber becomes a case.
-- [ITSM](./itsm.md) — the incident process the alarms feed.
+- [CSM](../csm/) — how the affected subscriber becomes a case.
+- [ITSM](../itsm/) — the incident process the alarms feed.
 - Longer walkthrough: `docs/modules/tsom/tsom-guide.md`.
-- [TSOM capabilities](./../docs/modules/tsom/tsom-capabilities.md) — Event Management, Metric Intelligence, Health Log Analytics, Service Impact Analysis, Synthetic Monitoring, AIOps LEAP, Now Assist skills, discovery protocols, TNI class hierarchy, discrepancy remediation — with the doc breadcrumb for each.
+- [TSOM capabilities](../../docs/modules/tsom/tsom-capabilities/) — Event Management, Metric Intelligence, Health Log Analytics, Service Impact Analysis, Synthetic Monitoring, AIOps LEAP, Now Assist skills, discovery protocols, TNI class hierarchy, discrepancy remediation — with the doc breadcrumb for each.
 - Official reference: [Telecom data model](https://www.servicenow.com/docs/r/telecom-service-ops/telecommunications-service-operations-management/telecom-data-model.html) (Brazil release, updated 2026-11-06).

@@ -1,13 +1,14 @@
 ---
 layout: default
 title: ITSM — Getting Started
+
 ---
 
 # ITSM — Getting Started (2026)
 
 **One line:** ITSM is the module that turns "something is broken" into a tracked, prioritised, SLA-bound record that survives audit — incident, problem, change, request.
 
-Back to the [guide index](./index.md) · [CSM](./csm.md) · [FSM](./fsm.md) · [TSOM](./tsom.md) · [Sales CRM](./sales-crm.md) · [HAM](./ham.md)
+Back to the [guide index](../) · [CSM](../csm/) · [FSM](../fsm/) · [TSOM](../tsom/) · [Sales CRM](../sales-crm/) · [HAM](../ham/)
 
 ---
 

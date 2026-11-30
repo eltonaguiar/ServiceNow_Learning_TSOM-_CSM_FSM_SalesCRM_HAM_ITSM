@@ -157,7 +157,7 @@ The gear menu (⚙️) > **Setup** opens the left-hand navigation panel. Key sec
 | Deployment Status | Setup > Deploy > Deployment Status |
 | Sandbox Templates | Setup > Sandboxes > Sandbox Templates |
 | DevOps Center (if enabled) | Setup, search "DevOps Center" |
-| Release engineering training | [DevOps Engineer track](./devops-engineer.md) |
+| Release engineering training | [DevOps Engineer track](../devops-engineer/) |
 
 ---
 

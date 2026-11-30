@@ -1,13 +1,14 @@
 ---
 layout: default
 title: Sales CRM — Getting Started
+
 ---
 
 # Sales CRM — Getting Started (2026)
 
 **One line:** Sales CRM runs the motion from lead to cash — lead → opportunity → quote → order → fulfilment — on the same account and product records that CSM and FSM service afterwards.
 
-Back to the [guide index](./index.md) · [CSM](./csm.md) · [FSM](./fsm.md) · [ITSM](./itsm.md) · [TSOM](./tsom.md) · [HAM](./ham.md)
+Back to the [guide index](../) · [CSM](../csm/) · [FSM](../fsm/) · [ITSM](../itsm/) · [TSOM](../tsom/) · [HAM](../ham/)
 
 ---
 
@@ -184,6 +185,6 @@ Trigger: Quote updated  (condition: discount_percent > 15)
 
 ## 8. Where to go next
 
-- [CSM](./csm.md) — what happens to the entitlement you just created.
-- [FSM](./fsm.md) — when the sold product needs an on-site install.
+- [CSM](../csm/) — what happens to the entitlement you just created.
+- [FSM](../fsm/) — when the sold product needs an on-site install.
 - Longer walkthrough: `docs/modules/sales-crm/sales-crm-guide.md`.

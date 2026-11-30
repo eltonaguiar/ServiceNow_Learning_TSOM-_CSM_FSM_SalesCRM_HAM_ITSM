@@ -104,7 +104,7 @@
   - [How to Force IRE from a Form](#how-to-force-ire-from-a-form)
   - [Example: Business Rule to Invoke IRE on Field Change](#example-business-rule-to-invoke-ire-on-field-change)
   - [Why Manual Edits Need This](#why-manual-edits-need-this)
-- [IntegrationHub Spoke → IRE: Making It Work and Knowing When to Skip It](#integrationhub-spoke-ire-making-it-work-and-knowing-when-to-skip-it)
+- [IntegrationHub Spoke → IRE: Making It Work and Knowing When to Skip It](#integrationhub-spoke--ire-making-it-work-and-knowing-when-to-skip-it)
   - [Part 1: Make an IntegrationHub Spoke Run IRE](#part-1-make-an-integrationhub-spoke-run-ire)
   - [Part 2: Stop Form Changes from Auto-Invoking IRE](#part-2-stop-form-changes-from-auto-invoking-ire)
   - [Part 3: Configuration Checks (do these before testing)](#part-3-configuration-checks-do-these-before-testing)
@@ -199,6 +199,7 @@
 
 
 - [Further learning:](#further-learning)
+
 ---
 
 ## Purpose
@@ -1474,6 +1475,7 @@ IRE (Discovery, Service Mapping, import sets), so create them carefully.
 - Duplicate CIs → wrong impact analysis
 - Stale data → wrong change risk assessment
 - Missing relationships → incomplete service maps
+
 ---
 
 ## Lab: Create a CI and a Relationship
@@ -3233,12 +3235,12 @@ To tune Dependency Views:
 
 ## Related Guides
 
-- [Discovery guide](./discovery-guide.md)
-- [Service Mapping guide](./servicemapping-guide.md)
-- [ITSM guide](./itsm-guide.md)
-- [HAM guide](./ham-guide.md)
-- [ITOM guide](./itom-guide.md)
-- [CMDB getting-started](./../../getting-started/cmdb.md)
+- [Discovery guide](../../discovery/discovery-guide/)
+- [Service Mapping guide](../../servicemapping/servicemapping-guide/)
+- [ITSM guide](../../itsm/itsm-guide/)
+- [HAM guide](../../ham/ham-guide/)
+- [ITOM guide](../../itom/itom-guide/)
+- [CMDB getting-started](../../../../getting-started/)
 
 ---
 

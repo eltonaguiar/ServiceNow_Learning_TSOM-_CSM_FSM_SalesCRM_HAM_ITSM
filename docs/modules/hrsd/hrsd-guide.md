@@ -64,6 +64,7 @@
 
 
 - [Further learning:](#further-learning)
+
 ---
 
 ## Purpose
@@ -528,9 +529,9 @@ Fallback link: [Human Resources Service Delivery Official Overview](https://www.
 
 ## Related Guides
 
-- [ITSM guide](./itsm-guide.md)
-- [CMDB guide](./cmdb-guide.md)
-- [HRSD getting-started](./../../getting-started/hrsd.md)
+- [ITSM guide](../../itsm/itsm-guide/)
+- [CMDB guide](../../cmdb/cmdb-guide/)
+- [HRSD getting-started](../../../../getting-started/hrsd/)
 
 ---
 

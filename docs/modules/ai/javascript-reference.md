@@ -568,17 +568,17 @@ ServiceNow server-side JavaScript (business rules, script includes, transform sc
 
 ### Cross-Reference
 
-- **[CMDB Guide → Security & ACLs](../cmdb/cmdb-guide.md#security--acls-for-cmdb)** — Access Control rules that gate who can read/write CMDB tables and fields
-- **[CMDB Guide → Performance Tweaks & Debugging](../cmdb/cmdb-guide.md#performance-tweaks--debugging-for-cmdb)** — CMDB-specific query optimization, index guidance, and IRE debugging
+- **[CMDB Guide → Security & ACLs](../../cmdb/cmdb-guide/#security--acls-for-cmdb)** — Access Control rules that gate who can read/write CMDB tables and fields
+- **[CMDB Guide → Performance Tweaks & Debugging](../../cmdb/cmdb-guide/#performance-tweaks--debugging-for-cmdb)** — CMDB-specific query optimization, index guidance, and IRE debugging
 
 ---
 
 
 ## Related Guides
 
-- **[AI Platform Guide](./ai-guide.md)** — AI-native tiers, Now Assist, Predictive Intelligence, Virtual Agent, AI Agents, NASK, governance, cost management
-- **[ITSM Guide](../itsm/itsm-guide/)** — Incident, Problem, Change, Request, Knowledge lifecycle
-- **[Custom Application Development Interview Prep](../../interviews/custom-application-development/)** — Scoped apps, Business Rules, Client Scripts, GlideRecord, GlideAjax
+- **[AI Platform Guide](../ai-guide/)** — AI-native tiers, Now Assist, Predictive Intelligence, Virtual Agent, AI Agents, NASK, governance, cost management
+- **[ITSM Guide](../../itsm/itsm-guide/)** — Incident, Problem, Change, Request, Knowledge lifecycle
+- **[Custom Application Development Interview Prep](../../../interviews/custom-application-development/)** — Scoped apps, Business Rules, Client Scripts, GlideRecord, GlideAjax
 
 ---
 

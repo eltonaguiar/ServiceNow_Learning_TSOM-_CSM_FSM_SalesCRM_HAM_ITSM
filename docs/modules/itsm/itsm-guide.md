@@ -26,17 +26,17 @@
   - [Incident — On Hold Reason](#incident--on-hold-reason)
   - [Change — Type](#change--type)
   - [Problem — State](#problem--state)
-- [🔍 Process Deep Dives](#-process-deep-dives)
-  - [🚨 Incident Management](#-incident-management)
-  - [🚨 Major Incident Management (MIM)](#-major-incident-management-mim)
-  - [🧩 Problem Management](#-problem-management)
+- [🔍 Process Deep Dives](#process-deep-dives)
+  - [🚨 Incident Management](#incident-management)
+  - [🚨 Major Incident Management (MIM)](#major-incident-management-mim)
+  - [🧩 Problem Management](#problem-management)
   - [Incident, Problem, and the records next to them](#incident-problem-and-the-records-next-to-them)
   - [⚙️ Change Management](#change-management)
-  - [📊 Major Incident vs Normal Incident Comparison](#-major-incident-vs-normal-incident-comparison)
-  - [📊 CAB & Change Types Decision Flow](#-cab--change-types-decision-flow)
-  - [📊 Change Collision Detection & Blackout Windows](#-change-collision-detection--blackout-windows)
-  - [📦 Request Fulfillment](#-request-fulfillment)
-  - [📖 Knowledge Management](#-knowledge-management)
+  - [📊 Major Incident vs Normal Incident Comparison](#major-incident-vs-normal-incident-comparison)
+  - [📊 CAB & Change Types Decision Flow](#cab--change-types-decision-flow)
+  - [📊 Change Collision Detection & Blackout Windows](#change-collision-detection--blackout-windows)
+  - [📦 Request Fulfillment](#request-fulfillment)
+  - [📖 Knowledge Management](#knowledge-management)
 - [Key Table Hierarchy](#key-table-hierarchy)
   - [ITSM Core Table Relationship Diagram](#itsm-core-table-relationship-diagram)
   - [Table Relationships](#table-relationships)
@@ -75,6 +75,7 @@
 
 
 - [Further learning:](#further-learning-itsm)
+
 ---
 
 ## Purpose
@@ -940,7 +941,7 @@ The map establishes relationships between these layers so that if SCCM reports a
 
 ## Integrations for Legacy / Public-Sector Environments
 
-The City-of-Toronto-style test leans on **legacy integration** more than modern spokes. The full treatment lives in [Cross-Cutting Platform Skills](../../cross-cutting.md); the short version:
+The City-of-Toronto-style test leans on **legacy integration** more than modern spokes. The full treatment lives in [Cross-Cutting Platform Skills](../../../cross-cutting/); the short version:
 
 | Pattern | How it works | Where it's configured |
 |---------|--------------|----------------------|
@@ -1303,14 +1304,14 @@ Fallback link: [IT Service Management Official Overview](https://www.youtube.com
 
 ## Related Guides
 
-- [CSM guide](./csm-guide.md)
-- [FSM guide](./fsm-guide.md)
-- [CMDB guide](./cmdb-guide.md)
-- [Discovery guide](./discovery-guide.md)
-- [TSOM guide](./tsom-guide.md)
-- [ITOM guide](./itom-guide.md)
-- [HRSD guide](./hrsd-guide.md)
-- [ITSM getting-started](./../../getting-started/itsm.md)
+- [CSM guide](../../csm/csm-guide/)
+- [FSM guide](../../fsm/fsm-guide/)
+- [CMDB guide](../../cmdb/cmdb-guide/)
+- [Discovery guide](../../discovery/discovery-guide/)
+- [TSOM guide](../../tsom/tsom-guide/)
+- [ITOM guide](../../itom/itom-guide/)
+- [HRSD guide](../../hrsd/hrsd-guide/)
+- [ITSM getting-started](../../../../getting-started/itsm/)
 
 ---
 

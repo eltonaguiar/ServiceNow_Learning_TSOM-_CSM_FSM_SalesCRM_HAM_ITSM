@@ -1,6 +1,7 @@
 ---
 layout: default
 title: GlideRecord & Server-Side Data Access
+
 ---
 
 # GlideRecord & Server-Side Data Access
@@ -25,6 +26,7 @@ Those are exactly the methods that separate "I have used GlideRecord" from "I kn
 - [Interview questions](#interview-questions)
 
 - [Further learning:](#further-learning)
+
 ---
 
 ## What GlideRecord is
@@ -282,9 +284,9 @@ table is the classic cause of a slow Business Rule that passes in dev and times 
 
 ## Related
 
-- [Platform Cross-Cutting Skills](../../cross-cutting/) — scripting patterns, ACLs, integrations
-- [JavaScript Reference](../ai/javascript-reference/) — GlideSystem, GlideAjax, GlideForm, GlideDateTime
-- [ITSM](../itsm/itsm-guide/) — the tables these queries run against
+- [Platform Cross-Cutting Skills](../../../cross-cutting/) — scripting patterns, ACLs, integrations
+- [JavaScript Reference](../../ai/javascript-reference/) — GlideSystem, GlideAjax, GlideForm, GlideDateTime
+- [ITSM](../../itsm/itsm-guide/) — the tables these queries run against
 
 ## Further learning:
 

@@ -1,13 +1,14 @@
 ---
 layout: default
 title: HRSD — Getting Started
+
 ---
 
 # HRSD — Getting Started (2026)
 
 **One line:** HR Service Delivery (HRSD) answers three questions on every employee interaction — *who is the employee, what do they need, what are they eligible for* — and ties them to one record: the HR case.
 
-Back to the [guide index](./index.md) · [ITSM](./itsm.md) · [CSM](./csm.md) · [FSM](./fsm.md) · [TSOM](./tsom.md) · [Sales CRM](./sales-crm.md) · [HAM](./ham.md) · [Discovery](./discovery.md)
+Back to the [guide index](../) · [ITSM](../itsm/) · [CSM](../csm/) · [FSM](../fsm/) · [TSOM](../tsom/) · [Sales CRM](../sales-crm/) · [HAM](../ham/) · [Discovery](../discovery/)
 
 ---
 
@@ -166,6 +167,6 @@ function onChange(control, oldValue, newValue, isLoading) {
 
 ## 8. Where to go next
 
-- [CSM](./csm.md) — the same case/task model with a customer instead of an employee
-- [ITSM](./itsm.md) — incident/problem/change that HR cases may escalate into
+- [CSM](../csm/) — the same case/task model with a customer instead of an employee
+- [ITSM](../itsm/) — incident/problem/change that HR cases may escalate into
 - Longer walkthrough: `docs/modules/hrsd/hrsd-guide.md`

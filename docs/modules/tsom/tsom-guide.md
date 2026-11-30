@@ -55,7 +55,7 @@
   - [What does not exist](#what-does-not-exist)
 - [Lab: Create Your First Telecom Service](#lab-create-your-first-telecom-service)
   - [What you just did, in plain English](#what-you-just-did-in-plain-english)
-- [📺 Visual & Video Guides](#-visual--video-guides)
+- [📺 Visual & Video Guides](#visual--video-guides)
   - [TSM Showcase](#tsm-showcase)
 - [SLAs, Dashboards & Workspaces](#slas-dashboards--workspaces)
   - [SLA Support](#sla-support)
@@ -70,11 +70,11 @@
   - [Service Graph Connector for OpenTelemetry — TSOM angle](#service-graph-connector-for-opentelemetry--tsom-angle)
 - [TSOM Implementer Skill Coverage — All 15 Course Skills](#tsom-implementer-skill-coverage--all-15-course-skills)
 - [TSOM Assurance Deep Dive](#tsom-assurance-deep-dive)
-- [🎓 Official Learning Resources](#-official-learning-resources)
-  - [📺 Verified Videos & Playlists](#-verified-videos--playlists)
-  - [🚀 Quick Start Guide](#-quick-start-guide)
-  - [🚀 The Authoritative Path](#-the-authoritative-path)
-- [💡 Memory Aids & Mnemonics](#-memory-aids--mnemonics)
+- [🎓 Official Learning Resources](#official-learning-resources)
+  - [📺 Verified Videos & Playlists](#verified-videos--playlists)
+  - [🚀 Quick Start Guide](#quick-start-guide)
+  - [🚀 The Authoritative Path](#the-authoritative-path)
+- [💡 Memory Aids & Mnemonics](#memory-aids--mnemonics)
   - [Business Rule Types — BAA](#business-rule-types--baa)
   - [Client Script Types — LOCS](#client-script-types--locs)
   - [UI Policy vs Data Policy vs Client Script](#ui-policy-vs-data-policy-vs-client-script)
@@ -85,9 +85,8 @@
   - [Transform Script — Coalesce = Match](#transform-script--coalesce--match)
   - [Debugging — Log First, Then Debug](#debugging--log-first-then-debug)
 - [Related Guides](#related-guides)
-
-
 - [Further learning:](#further-learning-tsom)
+
 ---
 
 ## Purpose
@@ -170,7 +169,7 @@ service is degraded → these 40 subscribers are affected → raise one incident
 **Not here:** the assurance *engine* is not under these menus. Event Management, Metric Intelligence,
 Health Log Analytics and **Synthetic Monitoring** are ITOM features TSOM consumes, and each has its own
 breadcrumb (Synthetic Monitoring lives under **IT Operations Management → Synthetic monitoring**).
-See the [capabilities page](tsom-capabilities.md#1-breadcrumb-map--where-each-capability-actually-lives)
+See the [capabilities page](../tsom-capabilities/#1-breadcrumb-map--where-each-capability-actually-lives)
 for the full map before you go hunting in Telecom Service Operations.
 
 **Tip:** If you don't see these menus, the TSOM application is not installed. The plugin to request is `com.sn_tsom_core` (Store app id `sn_tsom_core`) — see [Prerequisites and availability](#prerequisites--setup) below; there is no `com.snc.tsom` plugin.
@@ -521,7 +520,7 @@ column of the prerequisites table is the part that is actually your job.*
 > `cmdb_ci_optical_network_terminal`, network interfaces/ports/links — plus the TNI entity
 > tables, Event Management (`em_event`, `em_alert`, `em_unique_nodes`) and the standard
 > `cmdb_ci_service` layer. Verify every class name in your own instance before quoting it.
-> A verified walkthrough is in [`getting-started/tsom.md`](../../../getting-started/tsom.md).
+> A verified walkthrough is in [`getting-started/tsom.md`](../../../../getting-started/tsom/).
 
 
 ### Core Tables
@@ -1662,13 +1661,13 @@ Fallback link: [Telecom Service Operations Management Official Overview](https:/
 
 ## Related Guides
 
-- [Discovery guide](./discovery-guide.md)
-- [Service Mapping guide](./servicemapping-guide.md)
-- [CMDB guide](./cmdb-guide.md)
-- [ITOM guide](./itom-guide.md)
-- [ITSM guide](./itsm-guide.md)
-- [TSOM getting-started](./../../getting-started/tsom.md)
-- [TSOM capabilities](./tsom-capabilities.md)
+- [Discovery guide](../../discovery/discovery-guide/)
+- [Service Mapping guide](../../servicemapping/servicemapping-guide/)
+- [CMDB guide](../../cmdb/cmdb-guide/)
+- [ITOM guide](../../itom/itom-guide/)
+- [ITSM guide](../../itsm/itsm-guide/)
+- [TSOM getting-started](../../../../getting-started/tsom/)
+- [TSOM capabilities](../tsom-capabilities/)
 
 
 ---

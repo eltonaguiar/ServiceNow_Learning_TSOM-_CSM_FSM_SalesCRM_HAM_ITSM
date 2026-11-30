@@ -43,7 +43,7 @@
 - [Certifications](#certifications)
 - [Quiz](#quiz)
 
-Do the [crash course](./crash-course.md) first if Apex, Flow, profiles, and permission sets are still fuzzy. This page does not repeat that material.
+Do the [crash course](../crash-course/) first if Apex, Flow, profiles, and permission sets are still fuzzy. This page does not repeat that material.
 
 ---
 
@@ -149,7 +149,7 @@ Salesforce deploys are not file copies. The Metadata API compiles the payload ag
 | Coverage below 75% | Production gate | See [tests](#9-tests-and-validation) |
 | `CANNOT_MODIFY_MANAGED_OBJECT` | You tried to change a managed-package component | Configure around it, or upgrade the package. Do not fork it in Git |
 
-Governor limits still matter to you even if you are not writing the trigger. A deploy can succeed and the feature can still fall over in prod because the code is not bulkified. Read the [governor-limits section of the crash course](./crash-course.md) before you sign off on an Apex story. Your question in review: "what happens when this runs on 200 records?"
+Governor limits still matter to you even if you are not writing the trigger. A deploy can succeed and the feature can still fall over in prod because the code is not bulkified. Read the [governor-limits section of the crash course](../crash-course/) before you sign off on an Apex story. Your question in review: "what happens when this runs on 200 records?"
 
 ### 2b. Payload ceilings — the limits that decide whether a deploy is one deploy
 
@@ -275,7 +275,7 @@ Full copies contain customer data. In a bank that means SIN-adjacent identifiers
 
 Salesforce Data Mask is the product name to know. It is not assumed to be in every org; many banks also mask with a vendor tool or a reviewed script. Training goal: you can say what must be masked, who confirms it, and that unmasked Full sandboxes are not a place for broad logins.
 
-Setup paths (same style as the [breadcrumb page](./navigation-breadcrumbs.md)):
+Setup paths (same style as the [breadcrumb page](../navigation-breadcrumbs/)):
 
 | Task | Where |
 |------|--------|
@@ -361,7 +361,7 @@ You will be asked which of these you have used. Be honest about which you have c
 | AutoRABIT | CI/CD and data tooling in the same category | Same interview answer as Gearset/Copado: promotion path, back-promotion, where secrets live |
 | Change Sets | Setup UI between related orgs | Why they fail at this job's scale: no reviewable diff, no hotfix branch, profile XML you cannot merge, no rollback tag |
 
-Change Sets are the thing you can explain and then retire. [Labs](./labs-design.md) already lists them next to the CLI. This role's answer is CLI or a vendor UI that uses the Metadata API, with Git in front of both.
+Change Sets are the thing you can explain and then retire. [Labs](../labs-design/) already lists them next to the CLI. This role's answer is CLI or a vendor UI that uses the Metadata API, with Git in front of both.
 
 DevOps Center overview (verified): [Salesforce Help](https://help.salesforce.com/s/articleView?id=sf.devops_center_overview.htm&type=5).
 
@@ -383,7 +383,7 @@ If a legacy org still deploys profiles, deploy a thin delta with a tool that sup
 
 Smaller, still a conflict if every story edits one giant `CB_Admin` permission set. Split by feature or persona. Permission set groups are how you bundle them for a job function without creating a new monolith.
 
-Trailhead: [Permission Set Groups](https://trailhead.salesforce.com/content/learn/modules/permission-set-groups). Background on the model: [Data Security](https://trailhead.salesforce.com/content/learn/modules/data_security) and the [users and data guide](./user-management-data.md).
+Trailhead: [Permission Set Groups](https://trailhead.salesforce.com/content/learn/modules/permission-set-groups). Background on the model: [Data Security](https://trailhead.salesforce.com/content/learn/modules/data_security) and the [users and data guide](../user-management-data/).
 
 ### Record types
 
@@ -409,7 +409,7 @@ Working rules:
 - Know whether your deploy leaves the new version Draft or Active. Check in a sandbox before you promise prod behavior
 - Fast mitigation when a new active version is bad and the previous version is still in the org: activate the previous version in Setup > Flows. That is a mitigation, not a rollback of the Git history. Follow it with a proper redeploy of the last good tag
 
-Before-save vs after-save still matters to you, because a before-save flow that should have been a before-save flow and was built as after-save will time out under volume. You are not the Flow author, but you do not deploy a flow you cannot describe. Crash-course section: [Automation](./crash-course.md).
+Before-save vs after-save still matters to you, because a before-save flow that should have been a before-save flow and was built as after-save will time out under volume. You are not the Flow author, but you do not deploy a flow you cannot describe. Crash-course section: [Automation](../crash-course/).
 
 ### Apex and dependencies
 
@@ -587,7 +587,7 @@ Segregation of duties: the developer who wrote the Apex does not approve their o
 
 Do not put production customer data in a slide, a debug log pasted into a ticket, or a sandbox that has not been masked. Debug logs can contain field values. Turn them off when the diagnosis is done.
 
-This is the same discipline as the ServiceNow change path in the [cross-cutting guide](../cross-cutting.md): a ticket, a window, a backout, evidence. The metadata tool changes. The control does not.
+This is the same discipline as the ServiceNow change path in the [cross-cutting guide](../../cross-cutting/): a ticket, a window, a backout, evidence. The metadata tool changes. The control does not.
 
 ---
 
@@ -1304,10 +1304,10 @@ Answers are in the sections above. Write them out. If you cannot, do the matchin
 
 ## Related pages
 
-- [Crash course](./crash-course.md) — objects, security, Flow, Apex, governor limits
-- [Navigation breadcrumbs](./navigation-breadcrumbs.md) — Setup paths, including Deployment & DevOps
-- [Labs and design](./labs-design.md) — first Flow, trigger, LWC, callout
-- [Users and data](./user-management-data.md) — profiles, permission sets, import, field-level security
+- [Crash course](../crash-course/) — objects, security, Flow, Apex, governor limits
+- [Navigation breadcrumbs](../navigation-breadcrumbs/) — Setup paths, including Deployment & DevOps
+- [Labs and design](../labs-design/) — first Flow, trigger, LWC, callout
+- [Users and data](../user-management-data/) — profiles, permission sets, import, field-level security
 
 ---
 

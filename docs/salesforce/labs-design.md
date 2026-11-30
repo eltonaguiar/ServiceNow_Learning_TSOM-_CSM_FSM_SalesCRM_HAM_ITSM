@@ -338,7 +338,7 @@ system property. If you need a limit, that is a **governor limit**, and it is fi
 | **DevOps Center** | Salesforce-native work items and Git promotion, when the org has it enabled |
 | **Gearset / Copado / AutoRABIT** | Vendor compare-and-deploy pipelines used in enterprise orgs. Same Metadata API underneath |
 
-The release path, sandbox strategy, conflict clinic, and runbook for a commercial-banking DevOps Engineer role are in the [DevOps training track](./devops-engineer.md).
+The release path, sandbox strategy, conflict clinic, and runbook for a commercial-banking DevOps Engineer role are in the [DevOps training track](../devops-engineer/).
 
 ---
 

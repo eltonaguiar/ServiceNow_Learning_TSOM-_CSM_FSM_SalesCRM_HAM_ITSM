@@ -111,6 +111,7 @@
 
 
 - [Further learning:](#further-learning)
+
 ---
 
 ## Purpose
@@ -1374,11 +1375,11 @@ AI does not ship traditional OOTB dashboards — instead, **AI Control Tower** p
 
 ## Related Guides
 
-- [ITSM guide](./itsm-guide.md)
-- [ITOM guide](./itom-guide.md)
-- [CSM guide](./csm-guide.md)
-- [TSOM guide](./tsom-guide.md)
-- [Discovery guide](./discovery-guide.md)
+- [ITSM guide](../../itsm/itsm-guide/)
+- [ITOM guide](../../itom/itom-guide/)
+- [CSM guide](../../csm/csm-guide/)
+- [TSOM guide](../../tsom/tsom-guide/)
+- [Discovery guide](../../discovery/discovery-guide/)
 
 ---
 
@@ -1402,7 +1403,7 @@ AI does not ship traditional OOTB dashboards — instead, **AI Control Tower** p
 
 The full JavaScript/Glide API reference has been moved to its own page:
 
-**[JavaScript Reference — Glide APIs & Scripting Patterns](./javascript-reference/)**
+**[JavaScript Reference — Glide APIs & Scripting Patterns](../javascript-reference/)**
 
 This page covers GlideRecord, GlideSystem, GlideAjax, GlideForm, Business Rules, Script Includes, UI Policies, UI Actions, Scheduled Jobs, and all Glide utility APIs — the core scripting surface area tested in ServiceNow CSA/CAD interviews.
 

@@ -1,14 +1,14 @@
 # TSOM Capabilities — Assurance, AIOps, AI, and Inventory
 
 **Date:** 2026-11-06
-**Companion to:** [TSOM guide](tsom-guide.md)
+**Companion to:** [TSOM guide](../tsom-guide/)
 **Confidence:** verified against ServiceNow product documentation (Nov 2026); anything marked *verify* should be checked on your own instance.
 
 ---
 
 ## Why this page exists
 
-The [TSOM guide](tsom-guide.md) covers what TSOM *is*, how to install it, and the data model. It did
+The [TSOM guide](../tsom-guide/) covers what TSOM *is*, how to install it, and the data model. It did
 not cover the **capability list** — the named pieces an accreditation or implementation exam actually
 asks about: which component ingests alarms, which one groups them, which one watches metrics vs logs,
 where Synthetic Monitoring sits, and which doc breadcrumb each lives under.

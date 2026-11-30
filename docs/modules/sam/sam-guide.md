@@ -7,7 +7,7 @@
 **Confidence:** verify  
 **Updated:** 2026-11-16 — publisher-pack section (validated against Brazil docs), reconciliation arithmetic, soft-partitioning/10-percent myth, gaps closed  
 
-> **Scope note:** This guide targets the **SAM Administrator** role: entitlements, software models, reconciliation, compliance reporting, publisher audits, optimization/reclamation, renewal tracking, and SaaS license management. It is the software counterpart to the [HAM guide](../ham/ham-guide/).
+> **Scope note:** This guide targets the **SAM Administrator** role: entitlements, software models, reconciliation, compliance reporting, publisher audits, optimization/reclamation, renewal tracking, and SaaS license management. It is the software counterpart to the [HAM guide](../../ham/ham-guide/).
 
 ---
 
@@ -79,7 +79,7 @@
   - [Now Learning (structured training)](#now-learning-structured-training)
   - [Product documentation](#product-documentation)
   - [Official videos](#official-videos)
-- [💡 Memory Aids & Mnemonics](#-memory-aids--mnemonics)
+- [💡 Memory Aids & Mnemonics](#memory-aids--mnemonics)
   - [Business Rule Types — BAA](#business-rule-types--baa)
   - [Client Script Types — LOCS](#client-script-types--locs)
   - [UI Policy vs Data Policy vs Client Script](#ui-policy-vs-data-policy-vs-client-script)
@@ -91,9 +91,8 @@
   - [Debugging — Log First, Then Debug](#debugging--log-first-then-debug)
 - [Related Guides](#related-guides)
 - [AI Swarm Generated Videos (unofficial)](#ai-swarm-generated-videos-unofficial)
-
-
 - [Further learning:](#further-learning)
+
 ---
 
 ## Purpose
@@ -1949,13 +1948,13 @@ Individual official videos, in suggested watch order:
 
 ## Related Guides
 
-- **[HAM Guide](../ham/ham-guide/)** — Hardware Asset Management: the hardware half of ITAM
-- **[CMDB Guide](../cmdb/cmdb-guide/)** — CI classes, IRE, CMDB Health (installs reference CIs)
-- **[Discovery Guide](../discovery/discovery-guide/)** — how installs and CIs are actually collected
-- **[Service Mapping Guide](../servicemapping/servicemapping-guide/)** — service context for software on servers
-- **[ITSM Guide](../itsm/itsm-guide/)** — request/change/procurement context for software acquisition
-- **[Data Management & Migration](../../interviews/data-management-migration/)** — import sets, transform maps, coalesce for entitlement loads
-- **[JavaScript Reference](../ai/javascript-reference/)** — GlideRecord, GlideAggregate patterns for SAM reporting
+- **[HAM Guide](../../ham/ham-guide/)** — Hardware Asset Management: the hardware half of ITAM
+- **[CMDB Guide](../../cmdb/cmdb-guide/)** — CI classes, IRE, CMDB Health (installs reference CIs)
+- **[Discovery Guide](../../discovery/discovery-guide/)** — how installs and CIs are actually collected
+- **[Service Mapping Guide](../../servicemapping/servicemapping-guide/)** — service context for software on servers
+- **[ITSM Guide](../../itsm/itsm-guide/)** — request/change/procurement context for software acquisition
+- **[Data Management & Migration](../../../interviews/data-management-migration/)** — import sets, transform maps, coalesce for entitlement loads
+- **[JavaScript Reference](../../ai/javascript-reference/)** — GlideRecord, GlideAggregate patterns for SAM reporting
 
 ---
 

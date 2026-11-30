@@ -1,13 +1,14 @@
 ---
 layout: default
 title: HAM — Getting Started
+
 ---
 
 # HAM — Getting Started (2026)
 
 **One line:** HAM knows where every physical device is, who has it, what it cost, and when it must be retired — and can prove it in an audit.
 
-Back to the [guide index](./index.md) · [ITSM](./itsm.md) · [CSM](./csm.md) · [FSM](./fsm.md) · [TSOM](./tsom.md) · [Sales CRM](./sales-crm.md)
+Back to the [guide index](../) · [ITSM](../itsm/) · [CSM](../csm/) · [FSM](../fsm/) · [TSOM](../tsom/) · [Sales CRM](../sales-crm/)
 
 ---
 
@@ -215,7 +216,7 @@ function onChange(control, oldValue, newValue, isLoading) {
 
 ## 8. Where to go next
 
-- [ITSM](./itsm.md) — the incident that blocked the retire.
-- [FSM](./fsm.md) — the field tech consuming parts and assets.
+- [ITSM](../itsm/) — the incident that blocked the retire.
+- [FSM](../fsm/) — the field tech consuming parts and assets.
 - Longer walkthrough: `docs/modules/ham/ham-guide.md`.
 - Related repo: [`ServiceNow_Learning_SAM`](https://github.com/eltonaguiar/ServiceNow_Learning_SAM) for the software side of ITAM.

@@ -33,12 +33,12 @@
   - [Dispatch → Technician → Task Flow](#dispatch--technician--task-flow)
   - [Scheduling and Travel Time Flow](#scheduling-and-travel-time-flow)
 - [Lab: Create and Dispatch Your First Work Order](#lab-create-and-dispatch-your-first-work-order)
-- [📺 Visual & Video Guides](#-visual--video-guides)
+- [📺 Visual & Video Guides](#visual--video-guides)
   - [FSM Getting Started](#fsm-getting-started)
 - [SLAs, Dashboards & Workspaces](#slas-dashboards--workspaces)
 - [Quiz](#quiz)
-- [🎓 Official Learning Resources](#-official-learning-resources)
-  - [📺 Verified Videos & Playlists](#-verified-videos--playlists)
+- [🎓 Official Learning Resources](#official-learning-resources)
+  - [📺 Verified Videos & Playlists](#verified-videos--playlists)
   - [🚀 Quick Start Guide](#quick-start-guide)
   - [🚀 The Authoritative Path](#the-authoritative-path)
 - [💡 Memory Aids & Mnemonics](#memory-aids--mnemonics)
@@ -55,6 +55,7 @@
 
 
 - [Further learning:](#further-learning)
+
 ---
 
 ## Purpose
@@ -656,11 +657,11 @@ Fallback link: [Field Service Management Official Overview](https://www.youtube.
 
 ## Related Guides
 
-- [CSM guide](./csm-guide.md)
-- [ITSM guide](./itsm-guide.md)
-- [HAM guide](./ham-guide.md)
-- [CMDB guide](./cmdb-guide.md)
-- [FSM getting-started](./../../getting-started/fsm.md)
+- [CSM guide](../../csm/csm-guide/)
+- [ITSM guide](../../itsm/itsm-guide/)
+- [HAM guide](../../ham/ham-guide/)
+- [CMDB guide](../../cmdb/cmdb-guide/)
+- [FSM getting-started](../../../../getting-started/fsm/)
 
 ---
 

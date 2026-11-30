@@ -41,12 +41,12 @@ These themes appear in nearly every ServiceNow job description. Master them befo
 
 | Theme | What to Know | Key Guides to Review |
 |-------|-------------|---------------------|
-| **ITSM Core Processes** | Incident → Problem → Change → Request → Knowledge lifecycle; SLA/OLA; assignment groups; priority matrix | [ITSM Guide](../modules/itsm/itsm-guide/) |
-| **Integrations** | REST/SOAP outbound; inbound REST; MID Server; IntegrationHub spokes; Flow Designer | [Integration Guide](../cross-cutting/#integrations) |
-| **Scripting Fundamentals** | Business Rules, Client Scripts, UI Policies, UI Actions, GlideRecord, GlideAjax, GlideSystem; server-side vs client-side; performance | [JavaScript Reference](../modules/ai/javascript-reference/) |
-| **Flow Designer / Workflow** | No-code/low-code automation; triggers, actions, subflows, conditions; when to script vs configure | [AI Guide](../modules/ai/ai-guide/#flow-designer) |
-| **CMDB + HAM/SAM + Discovery** | `cmdb_ci`, `cmdb_rel_ci`, asset lifecycle, Discovery schedules, MID Server, IRE rules | [CMDB Guide](../modules/cmdb/cmdb-guide/), [Discovery Guide](../modules/discovery/discovery-guide/) |
-| **Update Sets, Testing, Documentation** | 3 types of update sets; source control/Git; unit/system/UAT testing; technical documentation | [Cross-Cutting Skills](../cross-cutting/#update-sets--source-control) |
+| **ITSM Core Processes** | Incident → Problem → Change → Request → Knowledge lifecycle; SLA/OLA; assignment groups; priority matrix | [ITSM Guide](../../modules/itsm/itsm-guide/) |
+| **Integrations** | REST/SOAP outbound; inbound REST; MID Server; IntegrationHub spokes; Flow Designer | [Integration Guide](../../cross-cutting/#integrations) |
+| **Scripting Fundamentals** | Business Rules, Client Scripts, UI Policies, UI Actions, GlideRecord, GlideAjax, GlideSystem; server-side vs client-side; performance | [JavaScript Reference](../../modules/ai/javascript-reference/) |
+| **Flow Designer / Workflow** | No-code/low-code automation; triggers, actions, subflows, conditions; when to script vs configure | [AI Guide](../../cross-cutting/#flow-designer) |
+| **CMDB + HAM/SAM + Discovery** | `cmdb_ci`, `cmdb_rel_ci`, asset lifecycle, Discovery schedules, MID Server, IRE rules | [CMDB Guide](../../modules/cmdb/cmdb-guide/), [Discovery Guide](../../modules/discovery/discovery-guide/) |
+| **Update Sets, Testing, Documentation** | 3 types of update sets; source control/Git; unit/system/UAT testing; technical documentation | [Cross-Cutting Skills](../../cross-cutting/#update-sets-vs-source-control) |
 | **CSA/CAD + ITIL/Agile** | Certification talking points; ITIL process awareness; Agile/Scrum ceremonies | [Certification Talking Points](#certification-talking-points) |
 
 ---
@@ -76,11 +76,11 @@ Walk through how you've **configured or extended ITSM + HAM** with a mix of OOTB
 
 | Module | Key Tables | Key Flows | Story to Tell | Relevant Guide |
 |--------|-----------|-----------|---------------|----------------|
-| ITSM | `incident`, `problem`, `change_request`, `task_sla`, `kb_knowledge` | Incident → resolution → problem → change | Reduced incident volume or improved resolution time | [ITSM Guide](../modules/itsm/itsm-guide/) |
-| HAM | `alm_asset`, `alm_hardware`, `ast_contract`, `alm_asset_model` | Procurement → assignment → retirement | Asset lifecycle managed; discovery-to-asset reconciliation | [HAM Guide](../modules/ham/ham-guide/) |
-| CSM | `sn_customerservice_case`, `customer_account`, `sn_customerservice_entitlement` | Case → entitlement check → resolution | Customer-facing case workflow | [CSM Guide](../modules/csm/csm-guide/) |
-| FSM | `wm_order`, `wm_task`, `wm_agent`, `wm_territory` | Work order → dispatch → completion | Technician dispatch and parts management | [FSM Guide](../modules/fsm/fsm-guide/) |
-| Sales CRM | `sn_sales_opportunity`, `sn_sales_account`, `sn_sales_quote` | Lead → opportunity → quote → order | Sales pipeline automation | [Sales CRM Guide](../modules/sales-crm/sales-crm-guide/) |
+| ITSM | `incident`, `problem`, `change_request`, `task_sla`, `kb_knowledge` | Incident → resolution → problem → change | Reduced incident volume or improved resolution time | [ITSM Guide](../../modules/itsm/itsm-guide/) |
+| HAM | `alm_asset`, `alm_hardware`, `ast_contract`, `alm_asset_model` | Procurement → assignment → retirement | Asset lifecycle managed; discovery-to-asset reconciliation | [HAM Guide](../../modules/ham/ham-guide/) |
+| CSM | `sn_customerservice_case`, `customer_account`, `sn_customerservice_entitlement` | Case → entitlement check → resolution | Customer-facing case workflow | [CSM Guide](../../modules/csm/csm-guide/) |
+| FSM | `wm_order`, `wm_task`, `wm_agent`, `wm_territory` | Work order → dispatch → completion | Technician dispatch and parts management | [FSM Guide](../../modules/fsm/fsm-guide/) |
+| Sales CRM | `sn_sales_opportunity`, `sn_sales_account`, `sn_sales_quote` | Lead → opportunity → quote → order | Sales pipeline automation | [Sales CRM Guide](../../modules/sales-crm/sales-crm-guide/) |
 
 ---
 
@@ -108,9 +108,9 @@ Emphasize **development-heavy work with light admin**, plus how you handle integ
 
 | Module | Key Tables | Key Flows | Story to Tell | Relevant Guide |
 |--------|-----------|-----------|---------------|----------------|
-| ITSM | `incident`, `problem`, `change_request` | Incident → problem → change | Technical resolution of recurring incidents | [ITSM Guide](../modules/itsm/itsm-guide/) |
-| HRSD | `sn_hr_core_case`, `sn_hr_core_task`, `sn_hr_core_profile` | HR case → knowledge → resolution | Employee case workflow; confidentiality handling | [HRSD Guide](../modules/hrsd/hrsd-guide/) |
-| ITOM | `em_event`, `em_alert`, `cmdb_ci`, `sys_mid_server` | Event → alert → correlation → incident | Noise reduction; alarm correlation | [ITOM Guide](../modules/itom/itom-guide/), [Discovery Guide](../modules/discovery/discovery-guide/) |
+| ITSM | `incident`, `problem`, `change_request` | Incident → problem → change | Technical resolution of recurring incidents | [ITSM Guide](../../modules/itsm/itsm-guide/) |
+| HRSD | `sn_hr_core_case`, `sn_hr_core_task`, `sn_hr_core_profile` | HR case → knowledge → resolution | Employee case workflow; confidentiality handling | [HRSD Guide](../../modules/hrsd/hrsd-guide/) |
+| ITOM | `em_event`, `em_alert`, `cmdb_ci`, `sys_mid_server` | Event → alert → correlation → incident | Noise reduction; alarm correlation | [ITOM Guide](../../modules/itom/itom-guide/), [Discovery Guide](../../modules/discovery/discovery-guide/) |
 
 ---
 
@@ -133,12 +133,12 @@ Discuss how you approach **shared infrastructure applications**, maintain **qual
 
 | Topic | What to Know | Relevant Guide |
 |-------|-------------|----------------|
-| Platform Architecture | Instance types (PDI, dev, test, prod), nodes, clusters, MID Servers | [Cross-Cutting](../cross-cutting/#platform-architecture) |
-| Governance | Update set standards, naming conventions, CAB process | [Cross-Cutting](../cross-cutting/#governance) |
-| Quality Management | Unit/system/UAT/regression testing, documentation standards | [Cross-Cutting](../cross-cutting/#testing) |
-| Troubleshooting | System logs, transaction logs, node health, performance monitoring | [Cross-Cutting](../cross-cutting/#troubleshooting) |
-| Upgrades | Upgrade paths, regression testing, instance health checks | [Cross-Cutting](../cross-cutting/#upgrades) |
-| Capacity Monitoring | Disk usage, transaction volume, concurrent users, response times | [Cross-Cutting](../cross-cutting/#monitoring) |
+| Platform Architecture | Instance types (PDI, dev, test, prod), nodes, clusters, MID Servers | [Cross-Cutting](../../cross-cutting/#platform-administration) |
+| Governance | Update set standards, naming conventions, CAB process | [Cross-Cutting](../../cross-cutting/#change-advisory-board-cab--change-types) |
+| Quality Management | Unit/system/UAT/regression testing, documentation standards | [Cross-Cutting](../../cross-cutting/#testing-strategy-unit--system--uat--regression) |
+| Troubleshooting | System logs, transaction logs, node health, performance monitoring | [Cross-Cutting](../../cross-cutting/#platform-administration) |
+| Upgrades | Upgrade paths, regression testing, instance health checks | [Cross-Cutting](../../cross-cutting/#upgrades-paths-regression-testing-health-checks-clone-post-tasks) |
+| Capacity Monitoring | Disk usage, transaction volume, concurrent users, response times | [Cross-Cutting](../../cross-cutting/#capacity-and-performance-monitoring) |
 
 ---
 
@@ -162,11 +162,11 @@ Shift into **technical leadership stories** — how you've guided design decisio
 
 | Topic | Story Elements | Example Angle | Relevant Guide |
 |-------|---------------|---------------|----------------|
-| Architecture Decisions | Requirements → options → recommendation → outcome | CMDB-based grouping vs manual assignment | [CMDB Guide](../modules/cmdb/cmdb-guide/) |
-| Mentoring | Junior dev → code review → skill growth → delivery impact | Helped junior write first Business Rule | [Cross-Cutting](../cross-cutting/#mentoring) |
-| Workshop Facilitation | Stakeholders → requirements → design → sign-off | CMDB data model workshop with business owners | [CMDB Guide](../modules/cmdb/cmdb-guide/) |
-| Upgrade Leadership | Planning → regression testing → cutover → post-review | Led major upgrade with zero downtime | [Cross-Cutting](../cross-cutting/#upgrades) |
-| CMDB/ITOM Improvement | Discovery gaps → reconciliation rules → data quality → impact | Reduced duplicate CIs by X% | [CMDB Guide](../modules/cmdb/cmdb-guide/), [Discovery Guide](../modules/discovery/discovery-guide/) |
+| Architecture Decisions | Requirements → options → recommendation → outcome | CMDB-based grouping vs manual assignment | [CMDB Guide](../../modules/cmdb/cmdb-guide/) |
+| Mentoring | Junior dev → code review → skill growth → delivery impact | Helped junior write first Business Rule | [Cross-Cutting](../../cross-cutting/#platform-administration) |
+| Workshop Facilitation | Stakeholders → requirements → design → sign-off | CMDB data model workshop with business owners | [CMDB Guide](../../modules/cmdb/cmdb-guide/) |
+| Upgrade Leadership | Planning → regression testing → cutover → post-review | Led major upgrade with zero downtime | [Cross-Cutting](../../cross-cutting/#upgrades-paths-regression-testing-health-checks-clone-post-tasks) |
+| CMDB/ITOM Improvement | Discovery gaps → reconciliation rules → data quality → impact | Reduced duplicate CIs by X% | [CMDB Guide](../../modules/cmdb/cmdb-guide/), [Discovery Guide](../../modules/discovery/discovery-guide/) |
 
 ---
 
@@ -178,12 +178,12 @@ Shift into **technical leadership stories** — how you've guided design decisio
 
 | Priority | Focus | Details | Relevant Guide |
 |----------|-------|---------|----------------|
-| 1 | **Custom Scoped Applications** | Data models, tables, forms, UI Policies, Business Rules, Scripting, JavaScript, GlideRecord, GlideAjax | [Cross-Cutting](../cross-cutting/#scoped-apps), [JavaScript Reference](../modules/ai/javascript-reference/) |
-| 2 | **Legacy Integration** | MID Server, JDBC/ODBC, SOAP web services, legacy auth (basic auth, VPN), flat-file transfers | [Integration Guide](../cross-cutting/#integrations), [Discovery Guide](../modules/discovery/discovery-guide/#mid-server) |
-| 3 | **Data Management** | Import Sets, Transform Maps, data cleansing, reconciliation, legacy data migration | [Cross-Cutting](../cross-cutting/#data-management) |
-| 4 | **Platform Architecture** | Scope management, cross-scope access, scope protection policies, roles, ACLs, ServiceNow Studio, Flow Designer | [Cross-Cutting](../cross-cutting/#platform-architecture), [JavaScript Reference](../modules/ai/javascript-reference/#acls) |
-| 5 | **Environment Management** | Update sets, version control, releases, upgrades, environment management, upgrade impact assessment | [Cross-Cutting](../cross-cutting/#update-sets--source-control) |
-| 6 | **ITSM Foundation** | Incident, Problem, Change, Request, Knowledge (supporting role) | [ITSM Guide](../modules/itsm/itsm-guide/) |
+| 1 | **Custom Scoped Applications** | Data models, tables, forms, UI Policies, Business Rules, Scripting, JavaScript, GlideRecord, GlideAjax | [Cross-Cutting](../../cross-cutting/#app-engine--scoped-applications), [JavaScript Reference](../../modules/ai/javascript-reference/) |
+| 2 | **Legacy Integration** | MID Server, JDBC/ODBC, SOAP web services, legacy auth (basic auth, VPN), flat-file transfers | [Integration Guide](../../cross-cutting/#integrations), [Discovery Guide](../../modules/discovery/discovery-guide/#23-mid-server-essentials) |
+| 3 | **Data Management** | Import Sets, Transform Maps, data cleansing, reconciliation, legacy data migration | [Cross-Cutting](../../cross-cutting/#import-sets-transform-maps-and-coalesce) |
+| 4 | **Platform Architecture** | Scope management, cross-scope access, scope protection policies, roles, ACLs, ServiceNow Studio, Flow Designer | [Cross-Cutting](../../cross-cutting/#platform-administration), [JavaScript Reference](../../modules/cmdb/cmdb-guide/#security--acls-for-cmdb) |
+| 5 | **Environment Management** | Update sets, version control, releases, upgrades, environment management, upgrade impact assessment | [Cross-Cutting](../../cross-cutting/#update-sets-vs-source-control) |
+| 6 | **ITSM Foundation** | Incident, Problem, Change, Request, Knowledge (supporting role) | [ITSM Guide](../../modules/itsm/itsm-guide/) |
 
 ### Prep Focus
 Walk through **custom scoped application development** (end-to-end from data model to business logic), **legacy system integration** (MID Server, JDBC, SOAP), and **legacy data migration** (Import Sets, Transform Maps, data cleansing). CSA certification talking points are essential.
@@ -192,11 +192,11 @@ Walk through **custom scoped application development** (end-to-end from data mod
 
 | Area | Key Concepts | Story to Tell | Relevant Guide |
 |------|-------------|---------------|----------------|
-| Scoped Apps | Table design, forms, UI Policies, Business Rules, Client Scripts, GlideRecord, GlideAjax | Custom app built from data model to deployment | [Cross-Cutting](../cross-cutting/#scoped-apps) |
-| Legacy Integration | MID Server, JDBC/ODBC, SOAP, basic auth, VPN, flat-file | Integration between ServiceNow and legacy/on-prem system | [Discovery Guide](../modules/discovery/discovery-guide/#mid-server) |
-| Data Migration | Import Sets, Transform Maps, coalesce, data cleansing, reconciliation | Legacy data migrated; handling duplicates and bad data | [Cross-Cutting](../cross-cutting/#data-management) |
-| Platform Architecture | Scope management, cross-scope access, ACLs, scope protection | Secured scoped app; controlled cross-scope access | [Cross-Cutting](../cross-cutting/#platform-architecture) |
-| Environment Mgmt | Update sets, version control, releases, upgrades | Moved changes dev → test → prod safely | [Cross-Cutting](../cross-cutting/#update-sets--source-control) |
+| Scoped Apps | Table design, forms, UI Policies, Business Rules, Client Scripts, GlideRecord, GlideAjax | Custom app built from data model to deployment | [Cross-Cutting](../../cross-cutting/#app-engine--scoped-applications) |
+| Legacy Integration | MID Server, JDBC/ODBC, SOAP, basic auth, VPN, flat-file | Integration between ServiceNow and legacy/on-prem system | [Discovery Guide](../../modules/discovery/discovery-guide/#23-mid-server-essentials) |
+| Data Migration | Import Sets, Transform Maps, coalesce, data cleansing, reconciliation | Legacy data migrated; handling duplicates and bad data | [Cross-Cutting](../../cross-cutting/#import-sets-transform-maps-and-coalesce) |
+| Platform Architecture | Scope management, cross-scope access, ACLs, scope protection | Secured scoped app; controlled cross-scope access | [Cross-Cutting](../../cross-cutting/#platform-administration) |
+| Environment Mgmt | Update sets, version control, releases, upgrades | Moved changes dev → test → prod safely | [Cross-Cutting](../../cross-cutting/#update-sets-vs-source-control) |
 
 ---
 
@@ -236,28 +236,28 @@ Use this matrix to find the relevant guide for each topic. All guides are in thi
 
 | Topic Area | Primary Guide | Supporting Guides |
 |------------|--------------|-------------------|
-| **ITSM** | [ITSM Guide](../modules/itsm/itsm-guide/) | [Cross-Cutting](../cross-cutting/) |
-| **CSM** | [CSM Guide](../modules/csm/csm-guide/) | [ITSM Guide](../modules/itsm/itsm-guide/) |
-| **FSM** | [FSM Guide](../modules/fsm/fsm-guide/) | [ITSM Guide](../modules/itsm/itsm-guide/) |
-| **HAM** | [HAM Guide](../modules/ham/ham-guide/) | [CMDB Guide](../modules/cmdb/cmdb-guide/), [Discovery Guide](../modules/discovery/discovery-guide/) |
-| **SAM** | [SAM Guide](../modules/sam/sam-guide/) | [CMDB Guide](../modules/cmdb/cmdb-guide/) |
-| **HRSD** | [HRSD Guide](../modules/hrsd/hrsd-guide/) | [ITSM Guide](../modules/itsm/itsm-guide/) |
-| **ITOM** | [ITOM Guide](../modules/itom/itom-guide/) | [Discovery](../modules/discovery/), [Event Mgmt](../modules/eventmanagement/), [Service Mapping](../modules/servicemapping/) |
-| **Discovery** | [Discovery Guide](../modules/discovery/discovery-guide/) | [MID Server](../modules/midserver/), [CMDB](../modules/cmdb/cmdb-guide/) |
-| **Service Mapping** | [Service Mapping Guide](../modules/servicemapping/servicemapping-guide/) | [CMDB](../modules/cmdb/cmdb-guide/), [ITOM](../modules/itom/itom-guide/) |
-| **Event Management** | [Event Management Guide](../modules/eventmanagement/eventmanagement-guide/) | [ITOM](../modules/itom/itom-guide/), [Metric Intelligence](../modules/metric-intelligence-hla/) |
-| **CMDB** | [CMDB Guide](../modules/cmdb/cmdb-guide/) | [Discovery](../modules/discovery/), [HAM](../modules/ham/ham-guide/), [IRE](../cross-cutting/#cmdb) |
-| **Integrations** | [Cross-Cutting: Integrations](../cross-cutting/#integrations) | [MID Server](../modules/midserver/), [JavaScript Reference](../modules/ai/javascript-reference/) |
-| **Scripting** | [JavaScript Reference](../modules/ai/javascript-reference/) | [Cross-Cutting: Scripting](../cross-cutting/#scripting) |
-| **Flow Designer** | [AI Guide: Flow Designer](../modules/ai/ai-guide/#flow-designer) | [Cross-Cutting: Workflows](../cross-cutting/#workflows) |
-| **Service Catalog** | [Service Catalog Guide](../modules/catalog/catalog-guide/) | [ITSM Guide](../modules/itsm/itsm-guide/) |
-| **Scoped Apps** | [Cross-Cutting: Scoped Apps](../cross-cutting/#scoped-apps) | [JavaScript Reference](../modules/ai/javascript-reference/) |
-| **Platform Architecture** | [Cross-Cutting: Platform Architecture](../cross-cutting/#platform-architecture) | [Getting Started: Foundation](../getting-started/foundation/) |
-| **Update Sets / Git** | [Cross-Cutting: Update Sets & Source Control](../cross-cutting/#update-sets--source-control) | [Getting Started: Foundation](../getting-started/foundation/) |
-| **Testing** | [Cross-Cutting: Testing](../cross-cutting/#testing) | — |
-| **Upgrades** | [Cross-Cutting: Upgrades](../cross-cutting/#upgrades) | — |
-| **Governance** | [Cross-Cutting: Governance](../cross-cutting/#governance) | — |
-| **AI / Now Assist** | [AI Guide](../modules/ai/ai-guide/) | [JavaScript Reference](../modules/ai/javascript-reference/) |
+| **ITSM** | [ITSM Guide](../../modules/itsm/itsm-guide/) | [Cross-Cutting](../../cross-cutting/) |
+| **CSM** | [CSM Guide](../../modules/csm/csm-guide/) | [ITSM Guide](../../modules/itsm/itsm-guide/) |
+| **FSM** | [FSM Guide](../../modules/fsm/fsm-guide/) | [ITSM Guide](../../modules/itsm/itsm-guide/) |
+| **HAM** | [HAM Guide](../../modules/ham/ham-guide/) | [CMDB Guide](../../modules/cmdb/cmdb-guide/), [Discovery Guide](../../modules/discovery/discovery-guide/) |
+| **SAM** | [SAM Guide](../../modules/sam/sam-guide/) | [CMDB Guide](../../modules/cmdb/cmdb-guide/) |
+| **HRSD** | [HRSD Guide](../../modules/hrsd/hrsd-guide/) | [ITSM Guide](../../modules/itsm/itsm-guide/) |
+| **ITOM** | [ITOM Guide](../../modules/itom/itom-guide/) | [Discovery](../../modules/discovery/discovery-guide/), [Event Mgmt](../../modules/events/events-guide/), [Service Mapping](../../modules/servicemapping/servicemapping-guide/) |
+| **Discovery** | [Discovery Guide](../../modules/discovery/discovery-guide/) | [MID Server](../../modules/discovery/discovery-guide/#23-mid-server-essentials), [CMDB](../../modules/cmdb/cmdb-guide/) |
+| **Service Mapping** | [Service Mapping Guide](../../modules/servicemapping/servicemapping-guide/) | [CMDB](../../modules/cmdb/cmdb-guide/), [ITOM](../../modules/itom/itom-guide/) |
+| **Event Management** | [Event Management Guide](../../modules/events/events-guide/) | [ITOM](../../modules/itom/itom-guide/), [Metric Intelligence](../../modules/itom/itom-guide/) |
+| **CMDB** | [CMDB Guide](../../modules/cmdb/cmdb-guide/) | [Discovery](../../modules/discovery/discovery-guide/), [HAM](../../modules/ham/ham-guide/), [IRE](../../cross-cutting/#cmdb-data-manager) |
+| **Integrations** | [Cross-Cutting: Integrations](../../cross-cutting/#integrations) | [MID Server](../../modules/discovery/discovery-guide/#23-mid-server-essentials), [JavaScript Reference](../../modules/ai/javascript-reference/) |
+| **Scripting** | [JavaScript Reference](../../modules/ai/javascript-reference/) | [Cross-Cutting: Scripting](../../cross-cutting/#scripting) |
+| **Flow Designer** | [AI Guide: Flow Designer](../../cross-cutting/#flow-designer) | [Cross-Cutting: Workflows](../../cross-cutting/#workflow-studio-vs-flow-designer-vs-workflow) |
+| **Service Catalog** | [Service Catalog Guide](../../modules/catalog/catalog-guide/) | [ITSM Guide](../../modules/itsm/itsm-guide/) |
+| **Scoped Apps** | [Cross-Cutting: Scoped Apps](../../cross-cutting/#app-engine--scoped-applications) | [JavaScript Reference](../../modules/ai/javascript-reference/) |
+| **Platform Architecture** | [Cross-Cutting: Platform Architecture](../../cross-cutting/#platform-administration) | [Getting Started: Foundation](../../../getting-started/foundation/) |
+| **Update Sets / Git** | [Cross-Cutting: Update Sets & Source Control](../../cross-cutting/#update-sets-vs-source-control) | [Getting Started: Foundation](../../../getting-started/foundation/) |
+| **Testing** | [Cross-Cutting: Testing](../../cross-cutting/#testing-strategy-unit--system--uat--regression) | — |
+| **Upgrades** | [Cross-Cutting: Upgrades](../../cross-cutting/#upgrades-paths-regression-testing-health-checks-clone-post-tasks) | — |
+| **Governance** | [Cross-Cutting: Governance](../../cross-cutting/#change-advisory-board-cab--change-types) | — |
+| **AI / Now Assist** | [AI Guide](../../modules/ai/ai-guide/) | [JavaScript Reference](../../modules/ai/javascript-reference/) |
 
 ---
 
@@ -294,23 +294,23 @@ Based on the interview themes above, the following sections should be verified/a
 
 | Guide | Section to Verify/Add | Status |
 |-------|----------------------|--------|
-| [Cross-Cutting](../cross-cutting/) | Scoped Applications deep-dive | ⏳ Needs review |
-| [Cross-Cutting](../cross-cutting/) | Legacy Integration patterns (MID Server, JDBC/ODBC, SOAP, flat-file) | ⏳ Needs review |
-| [Cross-Cutting](../cross-cutting/) | Data Migration: Import Sets, Transform Maps, coalesce, data cleansing | ⏳ Needs review |
-| [Cross-Cutting](../cross-cutting/) | Platform Architecture: instance types, scopes, cross-scope access, ACLs | ⏳ Needs review |
-| [Cross-Cutting](../cross-cutting/) | Update Sets & Git: remote update sets, PR workflow, deployment hygiene | ⏳ Needs review |
-| [Cross-Cutting](../cross-cutting/) | Testing: unit/system/UAT/regression, test frameworks | ⏳ Needs review |
-| [Cross-Cutting](../cross-cutting/) | Upgrades: paths, regression testing, health checks, clone post-tasks | ⏳ Needs review |
-| [Cross-Cutting](../cross-cutting/) | Governance: naming conventions, CAB, change advisory | ⏳ Needs review |
-| [Cross-Cutting](../cross-cutting/) | Troubleshooting: logs, transaction logs, performance | ⏳ Needs review |
-| [Cross-Cutting](../cross-cutting/) | Capacity Monitoring | ⏳ Needs review |
-| [Cross-Cutting](../cross-cutting/) | Mentoring/Leadership patterns | ⏳ Needs review |
-| [Discovery Guide](../modules/discovery/discovery-guide/) | MID Server deep-dive for legacy integration | ⏳ Needs review |
-| [JavaScript Reference](../modules/ai/javascript-reference/) | ACLs and cross-scope access patterns | ⏳ Needs review |
-| [CMDB Guide](../modules/cmdb/cmdb-guide/) | IRE rules tuning, Dynamic CI Groups, duplicate reduction | ⏳ Needs review |
-| [ITSM Guide](../modules/itsm/itsm-guide/) | Email-to-incident Flow patterns, auto-categorization | ⏳ Needs review |
-| [HAM Guide](../modules/ham/ham-guide/) | Discovery reconciliation to asset lifecycle | ⏳ Needs review |
-| [ITOM Guide](../modules/itom/itom-guide/) | Event correlation, noise reduction, alert-to-incident | ⏳ Needs review |
+| [Cross-Cutting](../../cross-cutting/) | Scoped Applications deep-dive | ⏳ Needs review |
+| [Cross-Cutting](../../cross-cutting/) | Legacy Integration patterns (MID Server, JDBC/ODBC, SOAP, flat-file) | ⏳ Needs review |
+| [Cross-Cutting](../../cross-cutting/) | Data Migration: Import Sets, Transform Maps, coalesce, data cleansing | ⏳ Needs review |
+| [Cross-Cutting](../../cross-cutting/) | Platform Architecture: instance types, scopes, cross-scope access, ACLs | ⏳ Needs review |
+| [Cross-Cutting](../../cross-cutting/) | Update Sets & Git: remote update sets, PR workflow, deployment hygiene | ⏳ Needs review |
+| [Cross-Cutting](../../cross-cutting/) | Testing: unit/system/UAT/regression, test frameworks | ⏳ Needs review |
+| [Cross-Cutting](../../cross-cutting/) | Upgrades: paths, regression testing, health checks, clone post-tasks | ⏳ Needs review |
+| [Cross-Cutting](../../cross-cutting/) | Governance: naming conventions, CAB, change advisory | ⏳ Needs review |
+| [Cross-Cutting](../../cross-cutting/) | Troubleshooting: logs, transaction logs, performance | ⏳ Needs review |
+| [Cross-Cutting](../../cross-cutting/) | Capacity Monitoring | ⏳ Needs review |
+| [Cross-Cutting](../../cross-cutting/) | Mentoring/Leadership patterns | ⏳ Needs review |
+| [Discovery Guide](../../modules/discovery/discovery-guide/) | MID Server deep-dive for legacy integration | ⏳ Needs review |
+| [JavaScript Reference](../../modules/ai/javascript-reference/) | ACLs and cross-scope access patterns | ⏳ Needs review |
+| [CMDB Guide](../../modules/cmdb/cmdb-guide/) | IRE rules tuning, Dynamic CI Groups, duplicate reduction | ⏳ Needs review |
+| [ITSM Guide](../../modules/itsm/itsm-guide/) | Email-to-incident Flow patterns, auto-categorization | ⏳ Needs review |
+| [HAM Guide](../../modules/ham/ham-guide/) | Discovery reconciliation to asset lifecycle | ⏳ Needs review |
+| [ITOM Guide](../../modules/itom/itom-guide/) | Event correlation, noise reduction, alert-to-incident | ⏳ Needs review |
 
 > **Next Steps:** Review each "⏳ Needs review" item above and add missing content to the linked guides. Use the interview themes as a checklist for completeness.
 

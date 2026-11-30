@@ -1,15 +1,16 @@
 ---
 layout: default
 title: Discovery — Getting Started
+
 ---
 
 # Discovery — Getting Started (2026)
 
 **One line:** Discovery is how ServiceNow learns what actually exists — it scans the network through a MID Server and keeps the CMDB true, including the software files sitting on every server.
 
-Back to the [guide index](./index.md) · [ITSM](./itsm.md) · [CSM](./csm.md) · [FSM](./fsm.md) · [TSOM](./tsom.md) · [Sales CRM](./sales-crm.md) · [HAM](./ham.md)
+Back to the [guide index](../) · [ITSM](../itsm/) · [CSM](../csm/) · [FSM](../fsm/) · [TSOM](../tsom/) · [Sales CRM](../sales-crm/) · [HAM](../ham/)
 
-Full guide: [Discovery module guide](../docs/modules/discovery/discovery-guide.md)
+Full guide: [Discovery module guide](../../docs/modules/discovery/discovery-guide/)
 
 ---
 
