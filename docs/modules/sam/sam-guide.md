@@ -24,6 +24,7 @@
 - [Entitlements — The Contract Side](#entitlements--the-contract-side)
 - [Publisher Packs & License Metrics (Add-Ons)](#publisher-packs--license-metrics-add-ons)
   - [Plugin IDs — verify in your instance](#plugin-ids--verify-in-your-instance)
+  - [Publisher pack coverage matrix — what each pack buys you](#publisher-pack-coverage-matrix--what-each-pack-buys-you)
   - [Where packs are installed and verified](#where-packs-are-installed-and-verified)
   - [What a metric group actually is (and where to find it)](#what-a-metric-group-actually-is-and-where-to-find-it)
   - [Metric attributes — the numbers the counting rule reads](#metric-attributes--the-numbers-the-counting-rule-reads)
@@ -338,6 +339,24 @@ flowchart LR
 | SAM Foundation | `com.snc.sams` | Foundation | Separate edition — no publisher packs |
 
 Note the inconsistent prefixes (`com.sn_samp_*` vs `com.snc.samp.*`) — that is how the packs are published, not a typo. Always confirm the ID from `System Applications > All Available Applications` in your instance rather than copying a plugin ID from any guide, including this one.
+
+### Publisher pack coverage matrix — what each pack buys you
+
+One row per pack: what to install, what gates it, and the single rule that most often changes the number. The plugin IDs and rules match the [Publisher Pack Notes — Validation Log](../publisher-packs-validated-notes/), where every claim carries its source page and status.
+
+| Pack | Plugin ID | Metric group(s) added | Hard gate / prerequisite | The rule that changes the number |
+|---|---|---|---|---|
+| **Adobe** | `com.sn_samp_adobe` | Adobe | Professional + pack | `User Subscription` consumes a right per active subscription record; *Allocated not in use* is the reclaim queue. Agreement types: Generic, ETLA, CLP, TLP, VIP |
+| **Citrix** | `com.sn_samp_citrix` | Citrix | Discovery schedule on the **Delivery Controller** (OData) | Per User/Device counts **distinct** users and devices; if users map at both Delivery Group and Application Group level, only **Application Group** counts |
+| **IBM** (incl. Red Hat) | `com.sn_samp_ibm` | IBM, Red Hat | PVU/RVU/VPC are supported **only** with ILMT, BigFix Inventory or a CVA provider (VPC needs API **v2**) | Full-capacity vs sub-capacity on activated cores; Red Hat metrics exist only behind the IBM pack |
+| **Microsoft** | `com.snc.samp.microsoft` | Microsoft | Professional + pack | `Minimum cores per processor` 4 (8 for Per Core with CAL) + 16/server; `Maximum active OSEs per server` 2; counts physical **and** virtual cores |
+| **Oracle** | `com.snc.samp.oracle` | Oracle | Processor core-factor table (`samp_processor_definition`) + `com.snc.samp.oracle.reconlevel` | NUP floors: EE 25/processor, SE2 10/server; a client access record forces **NUP only** (Per Processor is not used) |
+| **SAP** | `com.sn_samp_sap` | SAP | SAP engine-measurement tooling; activity transform maps are **off by default** | Named User Type comes from the software model; Digital Access counts *created* documents (material/financial ×0.2, all others ×1) |
+| **VMware** | `com.sn_samp_vmware` | VMware | Professional + pack | Per Processor = 1 right per **32 cores**; VVS/VVEP floor **16 cores per processor**; VVEP caps 3 hosts × 2 processors × 32 cores |
+| **SaaS License Management** | `sn_sam_saas_int` | Subscription, Consumption | ServiceNow Store request; CrowdStrike needs Yokohama P1 with `sn_sam_saas_int` 15.0.8 / `sn_itam_samp` 2.1.0 (else KB1801232) | Consumption/Subscription forces `License type = Subscription` |
+| **Engineering Applications** | `com.sn_samp_eng_app` | Common → Concurrent Licenses metrics | **OpenLM** or **Open iT** integration | Peak-based: rights = peak concurrent checkouts over the period (`com.snc.samp.eng.app.peak.usage.period`, default 30 days) |
+
+**How to use the matrix:** install → confirm the gate → verify the rule's attribute/property in the instance. If a pack is absent its metric group is absent too; do **not** model the product on a `Common` metric to make the picker non-empty — that computes a confident, wrong number. Record the product as out of scope until the pack is active.
 
 ### Where packs are installed and verified
 
@@ -2193,6 +2212,7 @@ Capabilities this guide does not cover in depth. Bullet points first; the deep d
 
 - **Software Asset Management Workspace / SAM dashboards** — licence position, compliance by publisher, reclamation candidates and true-up exposure.
 - **Publisher packs** — OOTB entitlement and reconciliation rules per vendor (Microsoft, Adobe, Oracle, SAP, IBM); coverage of your actual publishers decides how much of SAM is automated versus manual.
+- **Publisher pack validation log** — per-claim status (validated / corroborated / unverified), the exact documentation quotes each claim rests on, and the deliberately-not-asserted list behind the coverage matrix: [Publisher Pack Notes](../publisher-packs-validated-notes/).
 - **SaaS License Management** — subscription-based software (M365, Salesforce, Atlassian) tracked by usage rather than installation.
 - **Reclamation** — rules that remove unused installs and revoke licences; the only lever that reduces cost rather than merely reporting it.
 - **Service Graph Connectors** — the supported discovery path for software inventory (SCCM, Intune, BigFix) so reconciliation reads clean data.
@@ -2200,6 +2220,20 @@ Capabilities this guide does not cover in depth. Bullet points first; the deep d
 - **Software Asset Management integrations** — SAP/Oracle ERP for purchase history; entitlements without purchase records cannot reconcile.
 - **SAM Pro vs SAM Foundation** — the Pro plugin adds optimisation and reconciliation workflows; the guide should state which one it documents.
 
+
+### Publisher packs — what to re-verify each release
+
+Pack coverage is not a one-time install. The same pack can change its metric names, plugin ID or defaults between releases (the `Per Core (Physical Core)` / `Per Core (Virtual OSE)` collapse into `Per Core` in New York is the template), so treat these five surfaces as a release checklist:
+
+| Surface | What it answers | Caveat |
+|---|---|---|
+| System Definition > Plugins (search `samp`) | Which packs are active in this instance | IDs alternate between `com.sn_samp_*` and `com.snc.samp.*`; confirm in-instance, never from a guide |
+| Entitlement → Metric group choice list | Which metric families this instance can use | The group is inherited from the model; `Common` on a vendor product computes a confident wrong number |
+| Model → Metric Attributes | Which floors/caps the counting rule reads | Look-alike metrics do not share defaults (Microsoft Per Core 4/4 vs Per Core with CAL 8/8/16) |
+| Administration > Properties (SAM) | Pack-scoped defaults that silently change results | Oracle `reconlevel`, Microsoft SA cost ratios, IBM region, Citrix licence period |
+| Publisher overview / License usage view | The computed position and its inputs | Two surfaces, not the same; use License usage to dispute a number |
+
+**Release-drift rule:** after every upgrade, open one entitlement per pack and confirm the metric group still lists the metric your contract uses. A renamed metric does not raise an error — it simply stops matching, and the position drifts. Full per-claim provenance is in [Publisher Pack Notes — Validation Log](../publisher-packs-validated-notes/).
 
 ### SAM Workspace and publisher packs
 
