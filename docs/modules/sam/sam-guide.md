@@ -2207,7 +2207,44 @@ These are **opt-in**. They are not part of the canonical SAM learning path or CI
 
 ## Further learning:
 
-Capabilities this guide does not cover in depth. Bullet points first; the deep dives are added below as they are researched.
+> **Holding area, not a final taxonomy.** The items in this section are concepts that are likely gaps elsewhere in the SAM documentation. They are recorded here so they are not lost while the individual module sections are still being expanded. As those sections mature, each item should move to the module where it belongs; until then, treat this as a research and writing backlog rather than a statement that SAM stops here.
+
+### Discovery-to-SAM data path
+
+Discovery is usually described as four phases, but SAM only becomes useful at the end of the chain. The data path matters because a clean licence position is a discovery-quality claim before it is a licensing claim.
+
+| Phase | What happens | SAM relevance |
+|---|---|---|
+| **Scanning** | Shazzam probes IP ranges and open ports. | No SAM data. This only proves reachability. |
+| **Classification** | Probes and sensors identify the OS/device and running processes, which selects the next patterns. | Determines whether the device is a candidate for software discovery at all. |
+| **Identification** | The Identification and Reconciliation Engine (IRE) matches the device to existing CIs so duplicates are not created. Modern horizontal patterns can run Identification and Exploration together. | A duplicate or misidentified CI produces a duplicate or misattributed installation. |
+| **Exploration** | Deep commands and Discovery Patterns collect OS details, CPU sockets/cores, RAM and installed software packages. | This is the phase that writes software installation records and hardware attributes used by licence calculations. |
+
+The software installation record is written to **`cmdb_sam_sw_install`**, then normalized against the **SAM Content Library**. Hardware detail — processor count, cores per processor, memory — is collected in the same exploration path because core-based and processor-based metrics need it. If exploration returns partial data, the reconciliation is not “slightly wrong”; it is measuring a different estate.
+
+**Pattern governance that prevents silent SAM drift**
+
+- **Keep Store patterns current.** Discovery and Service Mapping Patterns are updated through the ServiceNow Store. A pattern that predates a vendor’s new edition or licensing metric can keep returning the old value without raising an error.
+- **Extend, do not edit, OOTB patterns.** Use an Extension Section in Pattern Designer. Direct edits to out-of-the-box patterns are skipped or overwritten during upgrades, and the resulting gap is usually discovered during an audit.
+- **Enable “Sync Installed Software” on custom patterns.** A custom application pattern that detects a niche product does not automatically create the corresponding `cmdb_sam_sw_install` record unless that post-processing/sync setting is configured.
+- **Verify command permissions.** Exploration silently returns partial edition data when the discovery credential lacks WMI/PowerShell rights on Windows or the required sudo/read permissions on Linux. Check the pattern’s required commands, not just “discovery succeeded.”
+- **Filter noise in the Discovery Configuration Console.** Use Discovery Definition → Configuration Console to control software discovery options and keyword filters. Unfiltered discovery floods `cmdb_sam_sw_install` with patches and non-licensable utilities, which makes reclamation and reconciliation noisier.
+- **Use file-based discovery for unregistered software.** Some commercial applications do not appear in Add/Remove Programs or the OS package manager. Configure file-based discovery for the relevant `.exe`/`.jar` paths when the standard patterns miss them.
+- **Separate Discovery Patterns from Service Graph Connectors.** Patterns are the agentless MID Server path; connectors (SCCM, Intune, BigFix) are the supported ingestion path for existing inventory. They answer different questions and should not be treated as interchangeable sources in one reconciliation without a dedupe rule.
+
+### Additional concepts to place later
+
+- **IRE and CMDB identification/reconciliation** — how identification rules, reconciliation rules, and CSDM domains decide which CI “owns” an installation; duplicate CIs are a SAM data-quality defect, not just a CMDB hygiene issue.
+- **Hardware Asset Management (HAM) boundary** — stockrooms, asset tags, assignment, lifecycle, disposal and financial asset records. SAM answers “what is installed and what are we entitled to”; HAM answers “what did we buy, where is it, and what is it worth.” The overlap is the CMDB, not the licence position.
+- **Virtualization and core-factor licensing** — VMware clusters, host cores, vMotion/affinity rules, soft partitioning and hard partitioning. Microsoft and Oracle can reach very different core counts from the same hypervisor; the licence metric and the virtual-to-physical mapping must be explicit.
+- **Cloud, containers and BYOL** — dedicated hosts, bring-your-own-licence terms, Kubernetes/node-level licensing, serverless and cloud marketplaces. Cloud spend is not the same as SAM entitlement, and a cloud cost dashboard is not a licence position.
+- **Contract and procurement lifecycle** — purchase orders, contracts, renewals, co-terming, true-up clauses and entitlement sources. Discovery can prove installation; it cannot prove the right to run the software without the purchase record.
+- **Licence metric glossary** — per core, per socket, per device, per user, named user, concurrent user, CAL, PVU/RVU, subscription and consumption metrics. A metric chosen on the model, not on the contract, produces a confident wrong number.
+- **Audit defence and evidence pack** — reconciliation output, entitlement evidence, purchase records, discovery evidence, scan dates and an SBOM/software inventory trail. The audit asks for the chain of evidence, not just the dashboard.
+- **Normalization and unrecognized software** — SAM Content Library coverage, custom normalization, publisher-pack gaps and the “unrecognized” queue. Unrecognized software is a measurement gap; it should not be silently excluded from the position.
+- **Chargeback and showback** — cost-centre and business-service allocation through CSDM. A true-up number that cannot be segmented by cost centre is not usable for chargeback.
+- **Data quality and certification** — stale installations, last-seen dates, duplicate records, confidence scores and CMDB data certification. A licence position is only as current as its oldest material discovery record.
+- **Reclamation and automation workflows** — approval paths, removal jobs, reharvesting, and the integration with ITSM/HAM. Reclamation is the only lever that reduces cost; reporting alone does not.
 
 - **Software Asset Management Workspace / SAM dashboards** — licence position, compliance by publisher, reclamation candidates and true-up exposure.
 - **Publisher packs** — OOTB entitlement and reconciliation rules per vendor (Microsoft, Adobe, Oracle, SAP, IBM); coverage of your actual publishers decides how much of SAM is automated versus manual.
